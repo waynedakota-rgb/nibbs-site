@@ -10,6 +10,13 @@
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <meta name="theme-color" content="#1F6B5E">
 <meta name="robots" content="noindex">
+<script>
+// nibbs.app/join/CODE is a study tree invite. GitHub Pages has no wildcard routes, so send it to /join/?c=CODE.
+(function () {
+  var m = window.location.pathname.match(/^\/join\/([A-Za-z]{6})\/?$/);
+  if (m) window.location.replace('/join/?c=' + m[1].toUpperCase());
+})();
+</script>
 </head>
 <body>
 <header><div class="bar"><a class="brand" href="/"><img src="/images/nibbs-icon-96.png" alt="" width="36" height="36">Nibbs</a>
