@@ -22,6 +22,7 @@ There is no iPhone app today. On an iPhone, Nibbs is available in the browser at
 ## Pages
 
 - [Home](https://nibbs.app/): what Nibbs does and common questions
+- [Plans](https://nibbs.app/plans): Bronze, Silver and Gold, with prices and a feature comparison
 - [Privacy policy](https://nibbs.app/privacy.html): what Nibbs collects and how to delete it
 - [Terms of use](https://nibbs.app/terms.html)
 - [Support](https://nibbs.app/support.html): how to get help, and how to cancel a plan

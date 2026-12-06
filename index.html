@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nibbs: Homework Planner</title>
 <meta name="description" content="Nibbs: Homework Planner is an Android app for students 13 and up, free with ads. It ranks your assignments and tests by impact and time, then plans them into the hours you're free.">
-<link rel="stylesheet" href="style.css">
-<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
-<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <meta name="theme-color" content="#1F6B5E">
 <link rel="canonical" href="https://nibbs.app/">
 <meta property="og:type" content="website">
@@ -188,51 +188,50 @@
 }
 </script>
 </head>
-<body class="home">
-<header class="top"><a class="brand" href="./"><img src="images/nibbs-icon-96.png" alt="" width="36" height="36">Nibbs</a><a class="btn btn-small" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dheader">Get the app</a></header>
-<main>
-
+<body class="market home">
+<header class="site-bar"><div class="in"><a class="brand" href="/"><img src="/images/nibbs-icon-96.png" alt="" width="36" height="36">Nibbs</a><a class="bar-link" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dheader">Get the app</a></div></header>
+<main id="top">
 <section class="hero">
-<div class="hero-words">
+<div class="wrap grid">
+<div>
+<p class="eyebrow">For students 13 and up</p>
 <h1>Homework, one bite at a time.</h1>
-<p class="what">Nibbs: Homework Planner ranks your assignments and tests, then plans them into the time you have. For students 13 and up.</p>
-<p class="promise">Bronze is free, with ads.</p>
-<div class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dhero">Get it on Google Play</a><a class="btn btn-2" href="https://app.nibbs.app">Use it on the web</a></div>
-<p class="where">On Android, and on the web at app.nibbs.app. There is no iPhone app today.</p>
+<p class="lead">Nibbs: Homework Planner ranks your assignments and tests, then plans them into the time you have.</p>
+<p class="lead price-line">Bronze is free, with ads. Silver is $1.99/mo or $9.99/yr. Gold is $4.99/mo or $39.99/yr.</p>
+<p class="lead">Monthly Silver and Gold have a 7-day free trial. Adults buy in the Android app, through Google Play. Teens see no prices and can't buy.</p>
+<div class="ctas">
+<a class="btn lg" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dhero">Get it on Google Play</a>
+<a class="btn btn-2 lg" href="/plans">See the plan and price</a>
 </div>
-<div class="hero-shots"><figure class="phone back"><img src="images/screens/week.webp" alt="Plan in the Nibbs app: a week calendar with homework bites in the free hours" width="600" height="1300"></figure><figure class="phone front"><img src="images/screens/today.webp" alt="Today's Bites in the Nibbs app: three ranked bites with a reason for each, like High impact, due Thu" width="600" height="1300"></figure></div>
+<p class="where">On Android, and on the web at <a href="https://app.nibbs.app">app.nibbs.app</a>. There is no iPhone app today.</p>
+</div>
+<div>
+<div class="phones" aria-label="Screens from the Nibbs app">
+<div class="phone l"><img src="/images/screens/week.webp" alt="Plan in the Nibbs app: a week calendar with homework bites in the free hours" width="390" height="844"></div>
+<div class="phone m"><img src="/images/screens/today.webp" alt="Today's Bites in the Nibbs app: three ranked bites with a reason for each, like High impact, due Thu" width="390" height="844"></div>
+<div class="phone r"><img src="/images/screens/plan.webp" alt="Plan in the Nibbs app: tasks numbered in the order to do them, grouped by day" width="390" height="844"></div>
+</div>
+</div>
+</div>
 </section>
 
-<section class="does">
-<h2><span class="mark" aria-hidden="true"></span>What it does</h2>
-<div class="does-grid">
-<ol class="steps">
-<li><span class="n" aria-hidden="true">1</span><p>Add your assignments and tests: how much each one counts, how long it'll take, and when it's due.</p></li>
-<li><span class="n" aria-hidden="true">2</span><p>Nibbs ranks them and builds today's plan from the time you actually have. Big jobs get split into bites across the days before they're due.</p></li>
-<li><span class="n" aria-hidden="true">3</span><p>Work through your bites with a focus timer and breaks. Fall behind, and the plan adjusts.</p></li>
-<li><span class="n" aria-hidden="true">4</span><p>Study with friends your own age in Trees. Share an assignment, cheer each other on, and choose who can see your schedule.</p></li>
-</ol>
+<section class="block" aria-labelledby="does">
+<div class="wrap">
+<h2 id="does">What it does</h2>
+<div class="grid3"><div class="card"><h3>Today's plan from the time you have</h3><p>Nibbs ranks your work and builds today's plan from the hours you're actually free.</p></div><div class="card"><h3>Big jobs, split into bites</h3><p>Long assignments and test study get split across the days before they're due.</p></div><div class="card"><h3>A timer, and a plan that adjusts</h3><p>Work through your bites with a focus timer and breaks. Fall behind, and the plan adjusts.</p></div><div class="card"><h3>Trees, with friends your own age</h3><p>Share an assignment, cheer each other on, and choose who can see your schedule.</p></div><div class="card"><h3>Works offline</h3><p>Nibbs works without internet. Sign in with Google if you want your homework backed up.</p></div><div class="card"><h3>Every rank has a reason</h3><p>Nibbs asks how much a task counts, how long it'll take, and when it's due. Each one shows its rank and a plain reason, like "High impact, due Thu".</p></div></div>
 <figure class="squirrel">
 <p class="bubble">We're nibbling away at the pile, bite by bite.</p>
-<img src="images/nibbs.png" alt="Nibbs the squirrel holding an acorn" width="180" height="200">
+<img src="/images/nibbs.png" alt="Nibbs the squirrel holding an acorn" width="180" height="200">
 </figure>
 </div>
 </section>
 
-<section class="story">
-<h2><span class="mark" aria-hidden="true"></span>How Nibbs ranks your homework</h2>
-<div class="story-grid"><div class="story-text">
-<p>Nibbs takes the Eisenhower matrix (urgent vs. important) and rebuilds it for school. It asks 3 things about every assignment: how much it counts toward your grade, how long it'll take, and when it's due.</p>
-<p>Work that counts a lot and goes fast comes first, big projects get planned ahead, and anything due soon jumps the line. Every task shows its rank and a plain reason, like "High impact, due Thu".</p>
-<p>Nibbs is made for teens and college students, 13 and older, in the United States. It is not for children under 13.</p>
-</div><figure class="phone story-shot"><img src="images/screens/plan.webp" alt="Plan in the Nibbs app: tasks numbered in the order to do them, grouped by day" width="600" height="1300"></figure></div>
-</section>
-
-<section id="plans" class="plans">
-<h2><span class="mark" aria-hidden="true"></span>Plans</h2>
-<p>Bronze is the plan everyone starts on. Adults (18 and older) can buy Silver or Gold in the Android app, through Google Play. Teens see no prices and can't buy.</p>
+<section id="plan" class="block" aria-labelledby="planh">
+<div class="wrap">
+<h2 id="planh">Plan and price</h2>
+<div class="compare-intro"><p>Bronze is the plan everyone starts on. Adults (18 and older) can buy Silver or Gold in the Android app, through Google Play. Teens see no prices and can't buy.</p></div>
 <div class="compare-wrap"><table class="compare">
-<caption class="visually-hidden">Compare plans</caption>
+<caption>Compare plans</caption>
 <thead><tr>
 <th scope="col"><span class="visually-hidden">Feature</span></th>
 <th scope="col">Bronze<span class="amt">Free, with ads</span></th>
@@ -248,31 +247,57 @@
 <tr><th scope="row">Covers up to 6 linked students</th><td><span class="no" aria-label="Not included">–</span></td><td><span class="no" aria-label="Not included">–</span></td><td><span class="yes" aria-label="Included">✓</span></td></tr>
 </tbody>
 </table></div>
+<div class="plan-notes">
 <p class="note">Prices in US dollars. Google Play shows the exact price before you buy. Plans are bought in the Android app.</p>
 <p class="note">* When a parent buys Silver, it turns ads off for up to 6 linked students in their household.</p>
+</div>
+</div>
 </section>
 
-
-<section class="questions">
-<h2><span class="mark" aria-hidden="true"></span>Questions</h2>
-<div class="faq"><details><summary>What is Nibbs?</summary><p>Nibbs: Homework Planner is a homework planner app for Android. It ranks your assignments and tests by how much they count, how long they take and when they're due, then fits them into the homework times you choose. It's made by Vectrix LLC in Georgia, USA.</p></details>
+<section class="block questions" aria-labelledby="faqh">
+<div class="wrap">
+<h2 id="faqh">Questions</h2>
+<div class="faq">
+<details><summary>What is Nibbs?</summary><p>Nibbs: Homework Planner is a homework planner app for Android. It ranks your assignments and tests by how much they count, how long they take and when they're due, then fits them into the homework times you choose. It's made by Vectrix LLC in Georgia, USA.</p></details>
 <details><summary>Is Nibbs free?</summary><p>Yes. Bronze, the plan everyone starts on, is free, with ads. Ads don't show on your Today list, the work timer, or while you're finishing a task. A teen can also turn ads off for free in Settings, Show ads.</p></details>
 <details><summary>What do Silver and Gold cost?</summary><p>Silver turns ads off. It's $1.99/mo or $9.99/yr. Gold turns ads off and adds school import, full Reports, and the parent view and alerts, and it covers up to 6 linked students. It's $4.99/mo or $39.99/yr. Monthly plans have a 7-day free trial. Prices in US dollars. Google Play shows the exact price before you buy. Plans are bought in the Android app.</p></details>
 <details><summary>Who can buy a plan?</summary><p>Adults (18 and older) who are signed in can buy Silver or Gold in the Nibbs Android app, through Google Play. Teens see no prices in the app and can't buy. A parent can get Silver or Gold on their own phone, and it covers their student once they link. When a parent buys Silver, it turns ads off for up to 6 linked students in their household. Plans can't be bought in the web app.</p></details>
 <details><summary>Is there a free trial?</summary><p>Monthly Silver and Gold start with a 7-day free trial, if Google Play offers you one. Yearly plans don't have a trial. Cancel in Google Play, Subscriptions before the 7 days end and you won't be charged.</p></details>
 <details><summary>How do I cancel? Can I get a refund?</summary><p>Open Google Play, then Subscriptions, pick Nibbs and cancel. Or in the Nibbs app, open Settings, Plans, then Manage in Google Play. Your plan stays on until the end of the period you paid for. Nibbs doesn't refund unused time. Google Play may refund a purchase under its own refund policy. If Google Play refunds a purchase, the plan ends right away.</p></details>
-<details><summary>Who handles my payment?</summary><p>Google Play takes the payment and handles renewals. Nibbs uses RevenueCat, a subscription service, to check which plan your account has. Nibbs doesn't get your card details. Read the <a href="privacy.html">privacy policy</a> for what each one receives.</p></details>
-<details><summary>I'm a parent. What can I see?</summary><p>With Gold, a parent can follow their student's homework progress in the Android app, once the student shares. The student gets a 6-letter code, you send the request, and the student taps Allow. The student can stop sharing at any time. See <a href="parent.html">Nibbs Gold for parents</a>.</p></details>
+<details><summary>Who handles my payment?</summary><p>Google Play takes the payment and handles renewals. Nibbs uses RevenueCat, a subscription service, to check which plan your account has. Nibbs doesn't get your card details. Read the <a href="/privacy.html">privacy policy</a> for what each one receives.</p></details>
+<details><summary>I'm a parent. What can I see?</summary><p>With Gold, a parent can follow their student's homework progress in the Android app, once the student shares. The student gets a 6-letter code, you send the request, and the student taps Allow. The student can stop sharing at any time. See <a href="/parent.html">Nibbs Gold for parents</a>.</p></details>
 <details><summary>Is Nibbs on iPhone?</summary><p>There is no iPhone app today. On an iPhone, open <a href="https://app.nibbs.app">app.nibbs.app</a> in Safari to use the Nibbs web app, then tap Share and Add to Home Screen.</p></details>
 <details><summary>Does Nibbs work offline?</summary><p>Yes. Nibbs works without internet. Sign in with Google if you want your homework backed up.</p></details>
-<details><summary>Is Nibbs safe for teens?</summary><p>Nibbs is for students 13 and older in the United States. Trees, the study groups, are for friends your own age, and you choose who can see your schedule. Read our <a href="privacy.html">privacy policy</a> and <a href="child-safety.html">child safety standards</a>.</p></details>
-<details><summary>How do I delete my account?</summary><p>See <a href="delete-account.html">Delete your account</a>. Deleting your account doesn't cancel Silver or Gold, so cancel in Google Play first.</p></details>
-<details><summary>How do I reach a person?</summary><p>Email <span class="email">support@nibbs.app</span>. In the app, open Help, then Email support.</p></details></div>
+<details><summary>Is Nibbs safe for teens?</summary><p>Nibbs is for students 13 and older in the United States. Trees, the study groups, are for friends your own age, and you choose who can see your schedule. Read our <a href="/privacy.html">privacy policy</a> and <a href="/child-safety.html">child safety standards</a>.</p></details>
+<details><summary>How do I delete my account?</summary><p>See <a href="/delete-account.html">Delete your account</a>. Deleting your account doesn't cancel Silver or Gold, so cancel in Google Play first.</p></details>
+<details><summary>How do I reach a person?</summary><p>Email <span class="email">support@nibbs.app</span>. In the app, open Help, then Email support.</p></details>
+</div>
+</div>
 </section>
 
-<nav><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="parent.html">For parents</a><a href="delete-account.html">Delete account</a><a href="child-safety.html">Child safety</a></nav>
+<section id="get-started" aria-labelledby="gs">
+<div class="wrap"><div class="band">
+<h2 id="gs">Get Nibbs on Android</h2>
+<p>Bronze is free, with ads. Adults can buy Silver or Gold in the Android app, through Google Play.</p>
+<a class="btn lg" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dcta">Get it on Google Play</a>
+</div></div>
+</section>
 </main>
-<footer><div class="bar">App developed by Vectrix LLC © 2026 · Questions: <span class="email">support@nibbs.app</span></div></footer>
+<footer class="site-foot"><div class="wrap"><div class="cols">
+<div><strong>Nibbs: Homework Planner</strong><p>App developed by Vectrix LLC © 2026</p></div>
+<div><strong>Legal</strong><ul>
+<li><a href="/privacy.html">Privacy</a></li>
+<li><a href="/terms.html">Terms</a></li>
+<li><a href="/child-safety.html">Child safety</a></li>
+<li><a href="/delete-account.html">Delete account</a></li>
+</ul></div>
+<div><strong>Help and contact</strong><ul>
+<li><a href="/support.html">Support</a></li>
+<li><a href="/parent.html">For parents</a></li>
+<li><a href="/plans">Plans</a></li>
+<li><span class="email">support@nibbs.app</span></li>
+</ul></div>
+</div></div></footer>
 <!-- Cloudflare Web Analytics: cookieless visit counts -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "269d220787624fdca90721e46e804940"}'></script>
 </body>
