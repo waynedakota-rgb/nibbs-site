@@ -161,8 +161,12 @@ body.market footer.site-foot a { font-weight: 600; }
   body.market .compare th:first-child, body.market .compare td:first-child { width: 30%; }
 }
 
-body.market .tier-head { display: flex; flex-direction: column; align-items: center; gap: 4px; }
-body.market .medal { display: block; margin: 0 auto 2px; }
+body.market .compare thead th { vertical-align: top; }
+body.market .tier-head { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+body.market .medal { display: block; width: 44px; height: auto; aspect-ratio: 32 / 40; margin: 0 auto 2px; }
+@media (min-width: 800px) {
+  body.market .medal { width: 64px; }
+}
 body.market .compare .amt { font-size: 24px; line-height: 26px; }
 body.market .compare .save { display: block; font-weight: 600; font-size: 12px; line-height: 16px; color: var(--primary); margin-top: 4px; }
 body.market .teaser > p { font-size: 18px; margin: 8px 0 0; }
