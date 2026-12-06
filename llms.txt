@@ -14,7 +14,7 @@ There is no iPhone app today. On an iPhone, Nibbs is available in the browser at
 - Silver turns ads off.
 - Gold turns ads off and adds school import, full Reports, and a parent view with alerts. Gold covers up to 6 linked students.
 - Adults (18 and older) can buy Silver and Gold in the Android app through Google Play. Teens see no prices and can't buy.
-- The 7-day free trial is on monthly plans only.
+- The 7-day free trial is on monthly and yearly plans.
 - Cancel in Google Play, Subscriptions. The plan stays on until the paid period ends. Nibbs doesn't refund unused time. Google Play may refund under its own policy, and a Play refund ends the plan right away.
 - Deleting a Nibbs account doesn't cancel a Google Play subscription.
 - Support is by email: support@nibbs.app.
