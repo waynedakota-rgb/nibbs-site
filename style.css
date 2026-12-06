@@ -44,3 +44,63 @@ footer .bar { padding: 18px 20px; }
 .bubble::after { content: ""; position: absolute; left: 50%; bottom: -9px; width: 14px; height: 14px; background: var(--surface); border-right: 2px solid var(--primary); border-bottom: 2px solid var(--primary); transform: translateX(-50%) rotate(45deg); }
 .get-app { display: inline-block; background: var(--primary); color: var(--surface); font-weight: 600; text-decoration: none; padding: 12px 22px; border-radius: 999px; margin-top: 4px; }
 .get-app:hover { background: var(--primary-deep); }
+/* Home page (body.home): the shared Vectrix landing flow. Sticky top bar, hero words and two phone screens, numbered steps, a story with one screen, a Questions accordion, then the page links. Nibbs colors, fonts and squirrel. */
+:root { --accent: #9A5524; --on-accent: #FFFFFF; --shadow: rgba(20, 50, 44, .18); }
+@media (prefers-color-scheme: dark) { :root { --accent: #E0A06A; --on-accent: #121A18; --shadow: rgba(0, 0, 0, .45); } }
+html { scroll-behavior: smooth; }
+body.home main { max-width: 1080px; padding: 24px 20px 64px; }
+body.home h1, body.home h2 { font-family: "Fredoka", "Lexend", system-ui, sans-serif; font-weight: 600; }
+.top { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; background: color-mix(in srgb, var(--surface) 90%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--hairline); }
+.top .brand { margin-right: 0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 22px; border-radius: 999px; background: var(--primary); color: var(--surface); font-weight: 600; text-decoration: none; font-size: 17px; border: 2px solid var(--primary); }
+.btn:hover { background: var(--primary-deep); border-color: var(--primary-deep); }
+.btn-2 { background: transparent; color: var(--text); border-color: var(--border); }
+.btn-2:hover { background: var(--primary-soft); border-color: var(--border); }
+.btn-small { min-height: 44px; padding: 8px 16px; font-size: 15px; }
+.btn:focus-visible, summary:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+.hero-words h1 { font-size: 42px; line-height: 1.15; margin: 0; letter-spacing: -.01em; }
+.hero-words .what { font-size: 19px; margin: 16px 0 0; max-width: 34ch; }
+.hero-words .promise { font-size: 19px; color: var(--muted); margin: 8px 0 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 8px; }
+.where { color: var(--muted); font-size: 15px; margin: 8px 0 0; }
+body.home .hero { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; padding: 24px 0 16px; margin: 0; }
+.phone { margin: 0; border-radius: 34px; padding: 8px; background: #16201D; box-shadow: 0 18px 40px var(--shadow), 0 2px 0 rgba(0, 0, 0, .2); }
+.phone img { display: block; width: 100%; height: auto; border-radius: 27px; aspect-ratio: 9 / 16; object-fit: cover; object-position: top; }
+.hero-shots { position: relative; height: 460px; max-width: 420px; margin: 0 auto; width: 100%; }
+.hero-shots .phone { position: absolute; width: 210px; }
+.hero-shots .back { left: 6%; top: 0; transform: rotate(-4deg); }
+.hero-shots .front { right: 4%; top: 56px; transform: rotate(3deg); }
+body.home h2 { display: flex; align-items: center; gap: 12px; font-size: 28px; margin: 48px 0 16px; }
+.mark { flex: none; width: 12px; height: 32px; border-radius: 6px; background: var(--accent); }
+.does-grid { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; }
+.steps { list-style: none; margin: 0; padding: 0; max-width: 760px; border-top: 1px solid var(--hairline); }
+.steps li { display: flex; gap: 22px; align-items: baseline; padding: 18px 4px; border-bottom: 1px solid var(--hairline); max-width: none; }
+.steps p { margin: 0; font-size: 19px; }
+.n { flex: none; font-family: "Fredoka", "Lexend", system-ui, sans-serif; font-weight: 600; font-size: 38px; line-height: 1; color: var(--accent); min-width: 28px; }
+.squirrel { margin: 0 auto; display: flex; flex-direction: column; align-items: center; }
+.squirrel img { width: 160px; height: auto; }
+.story-grid { display: grid; grid-template-columns: 1fr; gap: 32px; align-items: center; }
+.story-text p { font-size: 19px; line-height: 1.65; }
+.story-shot { max-width: 260px; margin: 0 auto; width: 100%; }
+body.home .faq { max-width: 760px; background: var(--surface); border: 1px solid var(--hairline); border-radius: 14px; padding: 4px 20px; box-shadow: 0 2px 0 var(--shadow); }
+.faq details { border-bottom: 1px solid var(--hairline); padding: 14px 0; }
+.faq details:last-child { border-bottom: 0; }
+.faq summary { cursor: pointer; font-weight: 600; list-style: none; position: relative; padding-right: 28px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 0; top: -2px; font-size: 22px; color: var(--primary); font-weight: 400; }
+.faq details[open] summary::after { content: "\2212"; }
+.faq details p { margin: 10px 0 0; }
+.unverified { background: #F2E3B3; color: #1C2B27; font-size: .85em; font-weight: 600; padding: 0 4px; border-radius: 4px; }
+body.home nav { max-width: 760px; margin-top: 48px; border-top: 1px solid var(--hairline); padding-top: 16px; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+body.home footer .bar { max-width: 1080px; }
+@media (min-width: 860px) {
+  .top { padding: 14px 40px; }
+  body.home main { padding: 24px 40px 72px; }
+  body.home .hero { grid-template-columns: 1.05fr .95fr; padding: 56px 0 40px; min-height: 560px; }
+  .hero-words h1 { font-size: 60px; }
+  .hero-shots { height: 540px; max-width: 480px; }
+  .hero-shots .phone { width: 250px; }
+  .does-grid { grid-template-columns: 1fr auto; gap: 48px; }
+  .story-grid { grid-template-columns: 1.4fr .6fr; gap: 56px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
