@@ -1,16 +1,31 @@
 # Nibbs: Homework Planner
 
-> Nibbs: Homework Planner is a free Android homework planner app for high school and college students aged 13 and older in the United States. It is made by Vectrix LLC (Alpharetta, Georgia). Not to be confused with other apps named Nibbs, such as an AI calorie tracker.
+> Nibbs: Homework Planner is an Android homework planner app for high school and college students aged 13 and older in the United States. It is made by Vectrix LLC (Alpharetta, Georgia). Not to be confused with other apps named Nibbs, such as an AI calorie tracker.
 
 Nibbs asks 3 things about every assignment or test: how much it counts toward the grade, how long it will take, and when it is due. It ranks the work, shows a plain reason for each rank, and plans it into the homework times the student chooses. Big assignments and test study are split into bites across the days before they are due. When something won't fit before its deadline, Nibbs warns the student right away.
 
-Other features: a focus timer with breaks, a plan that re-plans when the student falls behind, Trees (small study groups with friends their own age, needs sign-in), offline use, and Google sign-in for backup. Free, with ads. No iPhone version yet. English only.
+Other features: a focus timer with breaks, a plan that re-plans when the student falls behind, Trees (small study groups with friends their own age, needs sign-in), offline use, and Google sign-in for backup. English only.
+
+There is no iPhone app today. On an iPhone, Nibbs is available in the browser at app.nibbs.app.
+
+## Plans
+
+- Bronze is free, with ads.
+- Silver turns ads off.
+- Gold turns ads off and adds school import, full Reports, and a parent view with alerts. Gold covers up to 6 linked students.
+- Adults (18 and older) can buy Silver and Gold in the Android app through Google Play. Teens see no prices and can't buy.
+- The 7-day free trial is on monthly and yearly plans.
+- Cancel in Google Play, Subscriptions. The plan stays on until the paid period ends. Nibbs doesn't refund unused time. Google Play may refund under its own policy, and a Play refund ends the plan right away.
+- Deleting a Nibbs account doesn't cancel a Google Play subscription.
+- Support is by email: support@nibbs.app.
 
 ## Pages
 
 - [Home](https://nibbs.app/): what Nibbs does and common questions
+- [Plans](https://nibbs.app/plans): Bronze, Silver and Gold, with prices and a feature comparison
 - [Privacy policy](https://nibbs.app/privacy.html): what Nibbs collects and how to delete it
 - [Terms of use](https://nibbs.app/terms.html)
-- [Support](https://nibbs.app/support.html): how to get help
+- [Support](https://nibbs.app/support.html): how to get help, and how to cancel a plan
+- [Nibbs Gold for parents](https://nibbs.app/parent.html): what a parent sees and how a student links a parent in the Android app
 - [Delete your account](https://nibbs.app/delete-account.html)
 - [Child safety standards](https://nibbs.app/child-safety.html)
