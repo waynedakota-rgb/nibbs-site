@@ -81,6 +81,11 @@ body.market .eyebrow { font-size: 12px; line-height: 14px; letter-spacing: .9px;
 body.market .hero .lead { font-size: 18px; line-height: 1.5; color: var(--text); margin: 12px 0 0; }
 body.market .hero .price-line { font-weight: 700; }
 body.market .ctas { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+body.market .ctas .btn { width: 100%; }
+#get-nibbs { scroll-margin-top: 16px; }
+body.market .ways-note { margin: 12px 0 0; font-size: 15px; line-height: 1.45; color: var(--muted); }
+.band .ctas { margin: 20px auto 0; max-width: 560px; }
+body.market .band .ways-note { margin-left: auto; margin-right: auto; color: var(--surface); }
 body.market .where { color: var(--muted); font-size: 15px; margin: 12px 0 0; }
 
 .phones { overflow: hidden; display: flex; justify-content: center; align-items: flex-start; padding: 8px 0 24px; }
@@ -129,7 +134,8 @@ body.market footer.site-foot a { font-weight: 600; }
   body.market h2 { font-size: 34px; }
   body.market .hero { padding: 56px 0 40px; }
   body.market .hero .grid { grid-template-columns: 3fr 2fr; align-items: center; gap: 48px; }
-  body.market .ctas { flex-direction: row; flex-wrap: wrap; }
+  body.market .ctas { flex-direction: row; flex-wrap: nowrap; align-items: stretch; }
+  body.market .ctas .btn { width: auto; flex: 1 1 0; }
   .grid3 { grid-template-columns: repeat(3, 1fr); }
   .phones .phone { width: 150px; margin-left: -36px; border-radius: 26px; padding: 7px; }
   .phones .phone img { border-radius: 20px; }
