@@ -90,7 +90,6 @@ body.home .faq { max-width: 760px; background: var(--surface); border: 1px solid
 .faq summary::after { content: "+"; position: absolute; right: 0; top: -2px; font-size: 22px; color: var(--primary); font-weight: 400; }
 .faq details[open] summary::after { content: "\2212"; }
 .faq details p { margin: 10px 0 0; }
-.unverified { background: #F2E3B3; color: #1C2B27; font-size: .85em; font-weight: 600; padding: 0 4px; border-radius: 4px; }
 body.home nav { max-width: 760px; margin-top: 48px; border-top: 1px solid var(--hairline); padding-top: 16px; display: flex; flex-wrap: wrap; gap: 8px 20px; }
 body.home footer .bar { max-width: 1080px; }
 @media (min-width: 860px) {
@@ -104,3 +103,29 @@ body.home footer .bar { max-width: 1080px; }
   .story-grid { grid-template-columns: 1.4fr .6fr; gap: 56px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Plans compare table on the home page, in the church-landing style, Nibbs colors. */
+body.home .plans { max-width: 760px; }
+body.home .plans > p { font-size: 19px; margin: 16px 0 0; }
+body.home .compare-wrap { overflow-x: auto; margin-top: 20px; -webkit-overflow-scrolling: touch; background: var(--surface); border: 1px solid var(--hairline); border-radius: 14px; padding: 8px 14px; box-shadow: 0 2px 0 var(--shadow); }
+body.home table.compare { width: 100%; min-width: 360px; border-collapse: collapse; font-size: 14px; line-height: 19px; background: transparent; border: 0; border-radius: 0; }
+body.home .compare th, body.home .compare td { padding: 10px 6px; border: 0; border-top: 1px solid var(--hairline); text-align: center; vertical-align: middle; font-size: 14px; }
+body.home .compare th:first-child, body.home .compare td:first-child { text-align: left; padding-left: 0; width: 34%; }
+body.home .compare thead th { border-top: 0; vertical-align: bottom; font-family: "Fredoka", "Lexend", system-ui, sans-serif; font-weight: 600; font-size: 14px; line-height: 18px; }
+body.home .compare .amt { display: block; font-family: "Fredoka", "Lexend", system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 22px; margin: 4px 0 2px; }
+body.home .compare .per, body.home .compare .trial { display: block; font-weight: 400; font-size: 12px; line-height: 16px; color: var(--muted); }
+body.home .compare .trial { margin-top: 6px; }
+body.home .compare tbody th { font-weight: 600; font-size: 14px; line-height: 19px; }
+body.home .compare .yes { color: var(--primary); font-weight: 700; font-size: 18px; }
+body.home .compare .no { color: var(--border); font-size: 18px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+body.home .plans .note { background: none; border-radius: 0; padding: 0; margin: 12px 0 0; font-size: 14px; line-height: 20px; color: var(--muted); }
+
+@media (max-width: 520px) {
+  body.home table.compare { min-width: 0; }
+  body.home .compare th, body.home .compare td { padding: 8px 3px; font-size: 13px; }
+  body.home .compare thead th { font-size: 13px; }
+  body.home .compare .amt { font-size: 16px; line-height: 18px; }
+  body.home .compare .per, body.home .compare .trial { font-size: 11px; line-height: 14px; }
+  body.home .compare th:first-child, body.home .compare td:first-child { width: 30%; }
+}
