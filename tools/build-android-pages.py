@@ -25,7 +25,6 @@ ANDROID_PLANS = """<h2>Plans and ads</h2>
 <p><strong>To cancel:</strong> open Settings, then Plans, then Manage in Google Play. You can also cancel any time in Google Play. If you cancel, you keep your plan until the end of the time you paid for.</p>
 <p>Refunds follow Google Play's rules.</p>
 <p>If you're 13 to 17, you can buy a plan too. If you use someone else's card, check with them first.</p>
-<p>A parent with Silver or Gold can link up to 6 students and share the plan with them. Parent Reports come with Gold only.</p>
 <p>Deleting your Nibbs account doesn't cancel a Google Play subscription. Cancel it in Google Play first.</p>
 """
 
