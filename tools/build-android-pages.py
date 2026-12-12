@@ -8,6 +8,8 @@ so the two copies stay in step: each change below must match the main page exact
 this script stops.
 
 Run from the repo root:  python3 tools/build-android-pages.py
+  Add --selling only in the release that starts selling Silver and Gold: it swaps today's
+  "Premium and ads" paragraph for the Android "Plans and ads" section below.
 Then check:               python3 tools/check-android-pages.py
 """
 import pathlib, re, sys
@@ -17,8 +19,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # Android Plans section. NEW WORDING: needs Dakota's approval before this goes live.
 ANDROID_PLANS = """<h2>Plans and ads</h2>
 <p>Nibbs comes in three plans: Bronze, Silver and Gold.</p>
-<p>Bronze is free and shows ads. Teens only get non-personalized ads. Adults (18+) get personalized ads only if they allow them. Adults can opt out any time in Settings, Ads privacy, Do Not Sell or Share My Personal Information.</p>
-<p>Silver turns ads off. Gold turns ads off and adds more, as the Plans page in the app shows.</p>
+<p>Bronze is free and shows ads. If you're 13 to 17, you can turn ads off any time in Settings, Show ads. Teens only get non-personalized ads. Adults (18+) get personalized ads only if they allow them. Adults can opt out any time in Settings, Ads privacy, Do Not Sell or Share My Personal Information.</p>
+<p>Silver turns ads off. Gold turns ads off and adds more features. The Plans page in the app lists them.</p>
 <p>Silver and Gold are subscriptions. You buy them in the app through Google Play. Google Play shows the price and any free trial before you buy. They renew until you cancel in Google Play.</p>
 <p><strong>To cancel:</strong> open Settings, then Plans, then Manage in Google Play. You can also cancel any time in Google Play. If you cancel, you keep your plan until the end of the time you paid for.</p>
 <p>Refunds follow Google Play's rules.</p>
@@ -47,6 +49,7 @@ PAGES = {
     'terms': ('terms.html', 'Terms of use | Nibbs',
         'The terms of use for the Nibbs: Homework Planner Android app, made by Vectrix LLC.', [
         ('<a href="privacy.html">', '<a href="../privacy/">'),
+        ('when you use Nibbs: Homework Planner on any device.', 'when you use Nibbs: Homework Planner.'),
         ('section:premium', ANDROID_PLANS),
     ]),
     'support': ('support.html', 'Support | Nibbs',
@@ -84,6 +87,8 @@ TEMPLATE = """<!doctype html>
 </html>
 """
 
+SELLING = '--selling' in sys.argv
+
 def main():
     for slug, (src, title, desc, edits) in PAGES.items():
         html = (ROOT / src).read_text()
@@ -93,6 +98,8 @@ def main():
         body = m.group(0)
         for old, new in edits:
             if old == 'section:premium':
+                if not SELLING:
+                    continue  # keep today's words: Silver and Gold aren't for sale yet
                 sec = re.search(r'<h2>Premium and ads</h2>\n<p>.*?</p>\n', body, re.S)
                 if not sec:
                     sys.exit(f'{src}: Premium and ads section not found')
