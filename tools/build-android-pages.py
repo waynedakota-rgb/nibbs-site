@@ -16,7 +16,7 @@ import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
-# Android Plans section. NEW WORDING: needs Dakota's approval before this goes live.
+# Android Plans section. Wording approved by Dakota 2026-12-12 ("Approve all"). Goes live only with --selling.
 ANDROID_PLANS = """<h2>Plans and ads</h2>
 <p>Nibbs comes in three plans: Bronze, Silver and Gold.</p>
 <p>Bronze is free and shows ads. If you're 13 to 17, you can turn ads off any time in Settings, Show ads. Teens only get non-personalized ads. Adults (18+) get personalized ads only if they allow them. Adults can opt out any time in Settings, Ads privacy, Do Not Sell or Share My Personal Information.</p>
