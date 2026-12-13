@@ -4,6 +4,8 @@
 Fails if a page has a site menu or footer, links anywhere on nibbs.app outside /android/,
 links to the web app, or says anything about the web app, a browser, a computer,
 buying on the website, or typed prices. Exit 1 on any problem.
+android/join/ (tree invites) and android/get/ (download link) are written by hand; the other
+pages come from tools/build-android-pages.py.
 Run from the repo root: python3 tools/check-android-pages.py
 """
 import pathlib, re, sys
@@ -52,6 +54,10 @@ for p in pages:
     for rx, why in BANNED_TEXT:
         for m in re.finditer(rx, visible, re.I):
             problems.append(f'{rel}: {why}: "{visible[max(0,m.start()-40):m.end()+40].strip()}"')
+# Scripts on the Android pages (invite and download pages) must not send anyone to the web app.
+for js in sorted((ROOT / 'android').glob('**/*.js')):
+    if re.search(r'app\.nibbs\.app', js.read_text()):
+        problems.append(f'{js.relative_to(ROOT)}: web app address in a script')
 for line in problems:
     print('PROBLEM', line)
 print(f'{"FAIL" if problems else "PASS"}: {len(pages)} pages, {len(problems)} problems')
