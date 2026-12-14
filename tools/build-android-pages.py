@@ -39,7 +39,7 @@ PAGES = {
          'Collected by Google AdMob when an ad shows. A teen'),
         ('deleted. Signing out removes it from your account. The web app sends no notifications today</td>',
          'deleted. Signing out removes it from your account.</td>'),
-        ("This website (nibbs.app) and the web app (app.nibbs.app). Cloudflare hosts the web app, so it handles your browser's requests to load it, including your IP address. Visits to the web app are not counted. When you open",
+        ("This website (nibbs.app) and the web app (app.nibbs.app). It hosts the web app, so it handles your browser's requests to load it, including your IP address. Visits to the web app are not counted. When you open",
          'This website (nibbs.app). When you open'),
         (" If it was a typo, ask support. In the web app, Nibbs tells you it's for ages 13 and up, saves nothing from that answer, and doesn't open.</li>",
          ' If it was a typo, ask support.</li>'),
