@@ -47,6 +47,8 @@ PAGES = {
          'and that you bought it in Google Play</td><td>Google Play, when you buy or your plan changes</td>'),
         ('the purchase details Google Play or Link send it</td>', 'the purchase details Google Play sends it</td>'),
         ("<tr><td>Link, Stripe's checkout service</td><td>Website purchases only: your account email and account ID. At checkout you give Link your payment details directly. We don't see your full card number</td><td>Sells website plans for us, takes the payment and emails receipts. Link's use is covered by its own privacy policy</td></tr>\n", ''),
+        ('<p>In the Android app, Gold members can choose to connect Google Classroom.',
+         '<p>Gold members can choose to connect Google Classroom.'),
         ('<a href="delete-account.html">', '<a href="../delete-account/">'),
     ]),
     'terms': ('terms.html', 'Terms of use | Nibbs',

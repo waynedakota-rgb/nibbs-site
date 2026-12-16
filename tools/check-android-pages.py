@@ -27,7 +27,7 @@ ALLOWED_PHRASES = [
     'A few early iPhone testers signed in with Apple',
     'Sign in with Apple during our iPhone test',
 ]
-ALLOWED_EXTERNAL = ('mailto:', 'https://policies.google.com/', 'https://play.google.com/')
+ALLOWED_EXTERNAL = ('mailto:', 'https://policies.google.com/', 'https://play.google.com/', 'https://myaccount.google.com/permissions', 'https://developers.google.com/terms/api-services-user-data-policy')
 problems = []
 pages = sorted((ROOT / 'android').glob('**/*.html'))
 if not pages:
