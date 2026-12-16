@@ -49,6 +49,14 @@ PAGES = {
         ("<tr><td>Link, Stripe's checkout service</td><td>Website purchases only: your account email and account ID. At checkout you give Link your payment details directly. We don't see your full card number</td><td>Sells website plans for us, takes the payment and emails receipts. Link's use is covered by its own privacy policy</td></tr>\n", ''),
         ('<p>In the Android app, Gold members can choose to connect Google Classroom.',
          '<p>Gold members can choose to connect Google Classroom.'),
+        # Screenshot import (Android only, Gold). Wording approved by Dakota 2026-12-16 (mockup 8, "Yes").
+        ("as listed under 'Who we share it with' below.</p>",
+         "as listed under 'Who we share it with' below.</p>\n<p><strong>From a screenshot (Gold):</strong> if you pick or share a screenshot of your assignments, your phone reads the text on it. The screenshot isn't uploaded to us and Nibbs doesn't keep a copy. The assignments you choose to add are saved like homework you type in, and back up to your account when you're signed in.</p>"),
+        ('is the only outside ad company in Nibbs.</li>',
+         'is the only outside ad company in Nibbs. The Google text reader used for screenshots sends Google its own usage and error data, listed under Who we share it with.</li>'),
+        ('<tr><td data-label="Who">Google</td><td data-label="What they get">Sign-in only: Google confirms who you are</td><td data-label="Why">Google sign-in</td></tr>\n',
+         '<tr><td data-label="Who">Google</td><td data-label="What they get">Sign-in only: Google confirms who you are</td><td data-label="Why">Google sign-in</td></tr>\n'
+         '<tr><td data-label="Who">Google Play services text reader</td><td data-label="What they get">Only if you use From a screenshot: device and app information, a device identifier, performance and error data, and the picture\'s size and format. Not the picture or its text</td><td data-label="Why">Reads the text on your screenshot on your phone. Google uses this data to find problems and see how the reader is used</td></tr>\n'),
         ('<a href="delete-account.html">', '<a href="../delete-account/">'),
     ]),
     'terms': ('terms.html', 'Terms of use | Nibbs',
