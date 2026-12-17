@@ -97,10 +97,10 @@ SELLING = '--selling' in sys.argv
 def main():
     for slug, (src, title, desc, edits) in PAGES.items():
         html = (ROOT / src).read_text()
-        m = re.search(r'<main>.*?</main>', html, re.S)
+        m = re.search(r'<main[^>]*>.*?</main>', html, re.S)
         if not m:
             sys.exit(f'{src}: no <main>')
-        body = m.group(0)
+        body = m.group(0).replace('<main id="main">', '<main>', 1)  # skip-link target is for the website only
         for old, new in edits:
             if old == 'section:premium':
                 if not SELLING:
