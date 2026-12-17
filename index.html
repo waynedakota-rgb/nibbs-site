@@ -89,7 +89,7 @@
      "name": "Is Nibbs free?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Nibbs is free, with ads. Ads don't show on your Today list, the work timer, or while you're finishing a task."
+      "text": "Yes. Nibbs is free, with ads. Ads don't show on Today's Bites, the work timer, or while you're finishing a task."
      }
     },
     {
@@ -113,7 +113,7 @@
      "name": "Is Nibbs safe for teens?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Nibbs is for students 13 and older in the United States. Trees, the study groups, are for friends your own age, and you choose who can see your schedule. Read our privacy policy and child safety standards."
+      "text": "Nibbs is for students 13 and older in the United States. Trees, the study groups, are for friends your own age, and you choose who can see your schedule. Nibbs is not for children under 13. Read our privacy policy and child safety standards."
      }
     }
    ]
@@ -123,47 +123,83 @@
 </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <header><div class="bar"><a class="brand" href="./"><img src="images/nibbs-icon-96.png" alt="" width="36" height="36">Nibbs</a>
-<nav><a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="/web-terms/">Terms</a> · <a href="support.html">Support</a> · <a href="delete-account.html">Delete account</a></nav></div></header>
-<main>
-<section class="hero">
+<nav aria-label="Main"><a href="about.html">About</a><a href="support.html">Support</a></nav></div></header>
+<main id="main" class="home">
+<section class="sec hero-sec">
+<div class="wrap split">
 <div class="hero-text">
 <h1>Nibbs: Homework Planner</h1>
 <p class="lead">A free Android app that ranks your homework and plans it into the time you have. One bite at a time.</p>
-<p><a class="get-app" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dhero">Get it on Google Play</a></p>
+<div class="actions"><a class="btn btn-main" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dhero">Get it on Google Play</a><a class="btn btn-second" href="https://app.nibbs.app">Open the web app</a></div>
+<p class="small">On iPhone, iPad, or a computer? Use Nibbs in your browser.</p>
 </div>
-<figure class="hero-art">
-<p class="bubble">We're nibbling away at the pile, bite by bite.</p>
-<img src="images/nibbs.png" alt="Nibbs the squirrel holding an acorn" width="220" height="244">
-</figure>
+<div class="art">
+<div class="nibbs-say"><p class="bubble">Let's take the pile one bite at a time.</p><img src="images/nibbs.png" alt="Nibbs the squirrel holding an acorn" width="220" height="244"></div>
+<figure class="phone"><picture><source srcset="images/screen-today-bites.webp" type="image/webp"><img src="images/screen-today-bites.png" alt="Nibbs on a phone, showing Today's Bites: three bites of homework in order, with a Start button on the first." width="520" height="988" fetchpriority="high" decoding="async"></picture></figure>
+</div>
+</div>
 </section>
+<section class="sec alt" id="ranking">
+<div class="wrap split flip">
+<div class="art"><figure class="phone sm lift"><picture><source srcset="images/screen-ranked-plan.webp" type="image/webp"><img src="images/screen-ranked-plan.png" alt="Nibbs Plan screen: today's work numbered in the order to do it, each with a plain reason such as High impact, due Thu." width="520" height="988" loading="lazy" decoding="async"></picture></figure><figure class="phone sm"><picture><source srcset="images/screen-deadline-risk.webp" type="image/webp"><img src="images/screen-deadline-risk.png" alt="Nibbs showing a Science fair poster with a deadline risk: 5 hours needed, 1 hour 30 minutes free, short by 3 hours 30 minutes." width="520" height="988" loading="lazy" decoding="async"></picture></figure></div>
+<div>
+<h2>Your homework, in the right order</h2>
 <p>Nibbs: Homework Planner is a free Android app for high school and college students. Add your assignments and tests. Nibbs ranks them by how much they matter and how long they take, then fits them into the homework times you choose. Big jobs get split into bites across days, so nothing piles up the night before it's due.</p>
-<h2>What it does</h2>
+<h3>How Nibbs ranks your homework</h3>
+<p>Nibbs takes the Eisenhower matrix (urgent vs. important) and rebuilds it for school. It asks 3 things about every assignment: how much it counts toward your grade, how long it'll take, and when it's due. Work that counts a lot and goes fast comes first, big projects get planned ahead, and anything due soon jumps the line. Every task shows its rank and a plain reason, like "High impact, due Thu".</p>
 <ul>
-<li>Ranks your work and builds today's plan from the time you actually have.</li>
-<li>Splits big assignments and test study across the days before they're due.</li>
 <li>A focus timer with breaks, and a plan that adjusts when you fall behind.</li>
 <li>Trees: small study groups with friends your own age. Share an assignment, cheer each other on, and choose who can see your schedule.</li>
 <li>Works offline. Sign in with Google to back up your homework.</li>
 </ul>
-<h2>How Nibbs ranks your homework</h2>
-<p>Nibbs takes the Eisenhower matrix (urgent vs. important) and rebuilds it for school. It asks 3 things about every assignment: how much it counts toward your grade, how long it'll take, and when it's due. Work that counts a lot and goes fast comes first, big projects get planned ahead, and anything due soon jumps the line. Every task shows its rank and a plain reason, like "High impact, due Thu".</p>
-<h2>Who it's for</h2>
-<p>Made for teens and college students, 13 and older, in the United States. Nibbs is not for children under 13.</p>
+</div>
+</div>
+</section>
+<section class="sec soft" id="parents">
+<div class="wrap split">
+<div>
+<h2>For parents</h2>
+<p>See the week without the nagging. Link to your student's account, and Gold gives you full Reports: bites done, on time, planned vs actual, and history. Alerts start with a weekly summary and overdue work, and none come between 9 PM and 7 AM. Gold covers up to 6 linked students.</p>
+<p>Nibbs is for students 13 and up. Students can always see which alerts a parent gets.</p>
+</div>
+<div class="art"><figure class="phone"><picture><source srcset="images/screen-parent-reports.webp" type="image/webp"><img src="images/screen-parent-reports.png" alt="Nibbs Reports for parents, in a demo week: 4 of 5 days went to plan, 7 assignments finished, 6 on time, 1 overdue, and a chart of plan versus what got done." width="520" height="988" loading="lazy" decoding="async"></picture></figure></div>
+</div>
+</section>
+<section class="sec alt" id="devices">
+<div class="wrap split flip">
+<div class="art"><figure class="phone"><picture><source srcset="images/screen-week-calendar.webp" type="image/webp"><img src="images/screen-week-calendar.png" alt="Nibbs Plan calendar for a week, with each bite placed into the homework time the student chose." width="520" height="988" loading="lazy" decoding="async"></picture></figure></div>
+<div>
+<h2>Get Nibbs on any device</h2>
+<p>Android: get it on Google Play. iPhone, iPad, and computers: open app.nibbs.app in your browser and add it to your Home Screen.</p>
+<div class="actions"><a class="btn btn-main" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Ddevices">Get it on Google Play</a><a class="btn btn-second" href="https://app.nibbs.app">Open the web app</a></div>
+</div>
+</div>
+</section>
+<section class="sec faq-sec" id="faq">
+<div class="wrap">
 <h2>Questions</h2>
+<div class="faq">
+<div>
 <h3>What is Nibbs?</h3>
 <p>Nibbs: Homework Planner is a homework planner app for Android. It ranks your assignments and tests by how much they count, how long they take and when they're due, then fits them into the homework times you choose. It's made by Vectrix LLC in Georgia, USA.</p>
 <h3>Is Nibbs free?</h3>
-<p>Yes. Nibbs is free, with ads. Ads don't show on your Today list, the work timer, or while you're finishing a task. <a href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dfaq">Get it on Google Play</a>.</p>
+<p>Yes. Nibbs is free, with ads. Ads don't show on Today's Bites, the work timer, or while you're finishing a task. <a href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dfaq">Get it on Google Play</a>.</p>
 <h3>Is Nibbs on iPhone?</h3>
 <p>There is no iPhone app today. On an iPhone, open <a href="https://app.nibbs.app">app.nibbs.app</a> in Safari to use the Nibbs web app, then tap Share and Add to Home Screen.</p>
+</div>
+<div>
 <h3>Does Nibbs work offline?</h3>
 <p>Yes. Nibbs works without internet. Sign in with Google if you want your homework backed up.</p>
 <h3>Is Nibbs safe for teens?</h3>
-<p>Nibbs is for students 13 and older in the United States. Trees, the study groups, are for friends your own age, and you choose who can see your schedule. Read our <a href="privacy.html">privacy policy</a> and <a href="child-safety.html">child safety standards</a>.</p>
-<p><a href="privacy.html">Privacy policy</a> · <a href="/web-terms/">Terms of use</a> · <a href="support.html">Get help</a> · <a href="delete-account.html">Delete your account</a></p>
+<p>Nibbs is for students 13 and older in the United States. Trees, the study groups, are for friends your own age, and you choose who can see your schedule. Nibbs is not for children under 13. Read our <a href="privacy.html">privacy policy</a> and <a href="child-safety.html">child safety standards</a>.</p>
+</div>
+</div>
+</div>
+</section>
 </main>
-<footer><div class="bar">© 2026 Vectrix LLC · Nibbs: Homework Planner · Questions: <span class="email">support@nibbs.app</span></div></footer>
+<footer><div class="bar"><nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="/web-terms/">Terms</a><a href="delete-account.html">Delete account</a></nav><p>© 2026 Vectrix LLC · Nibbs: Homework Planner · Questions: <span class="email">support@nibbs.app</span></p></div></footer>
 <!-- Cloudflare Web Analytics: cookieless visit counts -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "269d220787624fdca90721e46e804940"}'></script>
 </body>
