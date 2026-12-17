@@ -211,3 +211,24 @@ footer.closing p { max-width: none; }
 @media (max-width: 380px) { .actions { flex-direction: column; align-items: flex-start; } }
 
 main { overflow-wrap: anywhere; }
+
+/* Story pass */
+.eyebrow { margin: 0 0 10px !important; font-size: 15px !important; font-weight: 600; letter-spacing: .04em; text-transform: none; color: var(--primary-deep) !important; }
+.hero-nibbs { position: absolute; z-index: 2; right: calc(var(--pw) * -.2); bottom: -4%; width: calc(var(--pw) * .46); height: auto; pointer-events: none; filter: drop-shadow(0 12px 12px rgba(15, 52, 45, .25)); }
+.btn-2 { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 2px solid var(--primary); border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; color: var(--primary-deep); background: transparent; transition: background-color .18s ease; }
+.btn-2:hover { background: var(--primary-soft); color: var(--primary-deep); text-decoration: none; }
+.btn-2:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+.section p.more { margin: 18px 0 0; }
+ol.steps { list-style: none; counter-reset: step; padding: 0; margin: 16px 0 0; }
+ol.steps li { counter-increment: step; position: relative; max-width: 54ch; padding: 8px 0 8px 40px; color: var(--muted); font-size: 17px; line-height: 1.55; }
+ol.steps li::before { content: counter(step); position: absolute; left: 0; top: 8px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: var(--primary-soft); color: var(--primary-deep); font-weight: 600; font-size: 15px; box-shadow: none; }
+#story .snapshot { float: none; margin: 8px auto; width: min(260px, 72%); }
+.close-line { margin: 18px 0 0; font-size: 22px; line-height: 1.35; font-weight: 500; }
+.after-letter { margin: 24px 0 0; }
+@media (max-width: 640px) {
+  .hero-sec .hero-nibbs { width: 92px; right: -10px; bottom: -12px; }
+  #parents .split { grid-template-rows: auto auto; }
+  #story .art { padding: 28px 0; }
+}
+@media (max-width: 640px) { header nav { flex-wrap: nowrap; gap: 0; } header nav a { padding: 0 8px; font-size: 14px; white-space: nowrap; } .brand { gap: 8px; font-size: 19px; } }
+@media (max-width: 380px) { header nav a { padding: 0 5px; font-size: 13px; } .brand { gap: 6px; font-size: 18px; } .brand img { width: 32px; height: 32px; } }
