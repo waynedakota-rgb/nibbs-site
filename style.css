@@ -83,7 +83,7 @@ footer p { margin: 0; max-width: none; }
 
 /* Home: every section is one screen, text left, picture right on one line */
 main.home { width: 100%; padding: 0; }
-.section { --h: 1; height: calc(var(--h) * 100svh); padding: 120px 0 72px; overflow: hidden; }
+.section { --h: 1; min-height: calc(var(--h) * 100svh); padding: 120px 0 72px; }
 .section.alt { background: var(--surface); }
 .section.soft { background: var(--primary-soft); }
 .split { display: grid; grid-template-columns: repeat(12, 1fr); gap: 0 24px; align-items: start; }
@@ -122,7 +122,7 @@ main.home { width: 100%; padding: 0; }
 .faq summary:hover { color: var(--primary); }
 .faq summary:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
 .faq p { margin: 0 0 12px; font-size: 16px; line-height: 1.5; }
-footer.closing { height: 100svh; background: var(--primary-soft); padding: 120px 0 72px; display: flex; flex-direction: column; }
+footer.closing { min-height: 100svh; background: var(--primary-soft); padding: 120px 0 72px; display: flex; flex-direction: column; }
 footer.closing > .wrap { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
 .close-word { font-size: min(13.5vw, 22svh); line-height: 1; font-weight: 700; margin: 0; letter-spacing: -0.02em; text-wrap: balance; }
 footer.closing .foot-row { padding-bottom: 0; }
@@ -149,8 +149,8 @@ footer.closing p { max-width: none; }
 @media (max-width: 640px) {
   :root { --gut: 20px; --nav: 64px; }
   .split > :first-child, .split > .art { grid-column: 1 / 13; }
-  .section { height: calc(var(--h) * 100lvh); padding: 96px 0 48px; }
-  .hero-sec { height: 100svh; padding: 88px 0 24px; }
+  .section { min-height: calc(var(--h) * 100lvh); padding: 96px 0 48px; }
+  .hero-sec { min-height: 100svh; padding: 88px 0 24px; }
   #ranking, #how, #parents, #faq { --h: 2; }
   #ranking .split, #how .split, #parents .split { grid-template-rows: 100lvh auto; row-gap: 0; }
   #devices .split { row-gap: 32px; }
@@ -174,3 +174,5 @@ footer.closing p { max-width: none; }
   .nibbs-say img { width: 200px; }
 }
 .split > * { min-width: 0; }
+
+main { overflow-wrap: anywhere; }
