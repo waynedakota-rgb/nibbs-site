@@ -78,7 +78,8 @@ TEMPLATE = """<!doctype html>
 <link rel="stylesheet" href="/style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-<meta name="theme-color" content="#1F6B5E">
+<meta name="theme-color" content="#F5F7F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121A18" media="(prefers-color-scheme: dark)">
 </head>
 <body>
 <!-- Android copy, made by tools/build-android-pages.py from /{src}. Do not edit by hand.
@@ -94,6 +95,21 @@ TEMPLATE = """<!doctype html>
 
 SELLING = '--selling' in sys.argv
 
+def add_labels(body):
+    """Copy each table's header words onto its cells as data-label, so style.css can stack rows as labelled cards on phones."""
+    def one(m):
+        t = m.group(0)
+        heads = re.findall(r'<th>(.*?)</th>', t)
+        def row(r):
+            i = [0]
+            def cell(_):
+                lab = heads[i[0]] if i[0] < len(heads) else ''
+                i[0] += 1
+                return '<td data-label="%s">' % lab
+            return re.sub(r'<td>', cell, r.group(0))
+        return re.sub(r'<tr><td>.*', row, t)
+    return re.sub(r'<div class="table"><table>.*?</table>', one, body, flags=re.S)
+
 def main():
     for slug, (src, title, desc, edits) in PAGES.items():
         html = (ROOT / src).read_text()
@@ -101,6 +117,7 @@ def main():
         if not m:
             sys.exit(f'{src}: no <main>')
         body = m.group(0).replace('<main id="main">', '<main>', 1)  # skip-link target is for the website only
+        body = re.sub(r' data-label="[^"]*"', '', body)  # edits below match plain <td>
         for old, new in edits:
             if old == 'section:premium':
                 if not SELLING:
@@ -113,6 +130,7 @@ def main():
             if body.count(old) != 1:
                 sys.exit(f'{src}: expected exactly one match for: {old[:70]}...')
             body = body.replace(old, new)
+        body = add_labels(body)
         out = ROOT / 'android' / slug / 'index.html'
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(TEMPLATE.format(title=title, desc=desc, src=src, main=body))
