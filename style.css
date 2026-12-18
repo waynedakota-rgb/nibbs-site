@@ -46,7 +46,7 @@ footer { border-top: 1px solid var(--hairline); color: var(--muted); font-size: 
 .letter::after { content: ""; display: block; clear: both; }
 .letter p { margin: 0 0 14px; }
 .letter .sign { font-family: "Fredoka", "Lexend", system-ui, sans-serif; font-weight: 600; font-size: 22px; margin: 6px 0 0; }
-.snapshot { float: right; width: 260px; margin: 6px -8px 18px 28px; padding: 10px 10px 32px; background: #FFFDF7; border-radius: 3px; transform: rotate(2deg); box-shadow: 0 8px 20px rgba(15, 26, 23, 0.2); position: relative; }
+.snapshot { float: right; width: 260px; margin: 6px -8px 18px 28px; padding: 10px 10px 32px; background: #FFFDF7; border-radius: 3px; box-shadow: 0 8px 20px rgba(15, 26, 23, 0.2); position: relative; }
 .snapshot img { display: block; width: 100%; height: auto; border-radius: 1px; }
 .snapshot::before { content: ""; position: absolute; top: -11px; left: 50%; width: 84px; height: 24px; margin-left: -42px; background: rgba(200, 222, 214, 0.8); border-radius: 2px; transform: rotate(-4deg); }
 @media (prefers-color-scheme: dark) {
@@ -55,7 +55,7 @@ footer { border-top: 1px solid var(--hairline); color: var(--muted); font-size: 
 }
 @media (max-width: 640px) {
   .letter { padding: 22px 18px 18px; }
-  .snapshot { float: none; width: 78%; max-width: 300px; margin: 8px auto 22px; transform: rotate(-2deg); }
+  .snapshot { float: none; width: 78%; max-width: 300px; margin: 8px auto 22px; }
 }
 
 /* Shared chrome: one gutter on both sides everywhere, fixed header, 44px tap areas */
@@ -131,7 +131,7 @@ main.home { width: 100%; padding: 0; overflow-x: clip; }
 .section:not(.hero-sec) .phone:hover { transform: translateY(-3px); }
 .nibbs-say { width: 100%; display: flex; flex-direction: column; align-items: flex-start; }
 .nibbs-say img { width: 220px; height: auto; filter: drop-shadow(0 14px 14px rgba(15, 52, 45, .22)); }
-.bubble { max-width: 260px; font-size: 18px; text-align: left; margin: 0 0 16px -16px; box-shadow: 0 8px 18px -6px rgba(15, 52, 45, .22); }
+.bubble { max-width: 260px; font-size: 18px; text-align: left; margin: 0 0 16px 0; box-shadow: 0 8px 18px -6px rgba(15, 52, 45, .22); }
 .faq { margin-top: 4px; }
 .faq details { border-bottom: 1px solid var(--hairline); }
 .faq details:first-child { border-top: 1px solid var(--hairline); }
@@ -214,7 +214,7 @@ main { overflow-wrap: break-word; }
 
 /* Story pass */
 .eyebrow { margin: 0 0 10px !important; font-size: 15px !important; font-weight: 600; letter-spacing: .04em; text-transform: none; color: var(--primary-deep) !important; }
-.hero-nibbs { position: absolute; z-index: 2; right: calc(var(--pw) * -.2); bottom: -4%; width: calc(var(--pw) * .46); height: auto; pointer-events: none; filter: drop-shadow(0 12px 12px rgba(15, 52, 45, .25)); }
+.hero-nibbs { position: absolute; z-index: 2; right: calc((100% - var(--pw) * 1.48) / 2); bottom: 0; width: calc(var(--pw) * .46); height: auto; pointer-events: none; filter: drop-shadow(0 12px 12px rgba(15, 52, 45, .25)); }
 .btn-2 { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 2px solid var(--primary); border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; color: var(--primary-deep); background: transparent; transition: background-color .18s ease; }
 .btn-2:hover { background: var(--primary-soft); color: var(--primary-deep); text-decoration: none; }
 .btn-2:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
@@ -226,7 +226,7 @@ ol.steps li::before { content: counter(step); position: absolute; left: 0; top: 
 .close-line { margin: 18px 0 0; font-size: 22px; line-height: 1.35; font-weight: 500; }
 .after-letter { margin: 24px 0 0; }
 @media (max-width: 640px) {
-  .hero-sec .hero-nibbs { width: 92px; right: -10px; bottom: -12px; }
+  .hero-sec .hero-nibbs { width: 92px; right: calc((100% - var(--pw)) / 2); bottom: 8px; }
   #parents .split { grid-template-rows: auto auto; }
   #story .art { padding: 28px 0; }
 }
@@ -244,4 +244,27 @@ ol.steps li::before { content: counter(step); position: absolute; left: 0; top: 
   td[data-label]::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: var(--muted); }
   td:first-child { font-weight: 600; }
   td:first-child::before { font-weight: 600; }
+}
+
+/* Design-check fixes: focus never hides under the fixed header, 44px nav links, FAQ answers use the full column, story picture at a size that fills its screen */
+a, summary, button { scroll-margin-top: calc(var(--nav) + 12px); }
+header nav a, footer nav a { min-width: 44px; justify-content: center; }
+.faq p { max-width: none; }
+#story .snapshot { width: min(360px, 72%); }
+@media (max-width: 640px) {
+  #story .snapshot { width: min(220px, 64%); }
+  #story .art { padding: 16px 0; }
+  .faq summary { min-height: 48px; }
+  .faq p { margin-bottom: 12px; }
+  #faq { padding-top: 88px; }
+  #faq .split { row-gap: 24px; }
+  .section:not(.hero-sec) .actions .btn-web, .close-row .actions .btn-web { width: 100%; }
+}
+
+@media (min-width: 641px) { .faq p { margin-bottom: 6px; } }
+@media (max-width: 1100px) { .hero-nibbs { right: calc((100% - var(--pw)) / 2); } }
+@media (max-width: 820px) and (min-width: 641px) {
+  .section:not(.hero-sec):not(#faq) .split > :first-child, .section:not(.hero-sec):not(#faq) .split > .art { grid-column: 1 / 13; }
+  .section:not(.hero-sec):not(#faq) .art { --pw: 260px; min-height: 0; padding: 28px 0 0; }
+  #story .snapshot { width: min(300px, 60%); }
 }
