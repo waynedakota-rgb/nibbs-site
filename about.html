@@ -8,7 +8,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<meta name="theme-color" content="#1F6B5E">
+<meta name="theme-color" content="#F5F7F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121A18" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://nibbs.app/about.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nibbs: Homework Planner">
@@ -22,9 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-<header><div class="bar"><a class="brand" href="./"><img src="images/nibbs-icon-96.png" alt="" width="36" height="36">Nibbs</a>
-<nav><a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="about.html">Support</a> · <a href="delete-account.html">Delete account</a></nav></div></header>
-<main>
+<header class="nav"><a class="skip" href="#main">Skip to main content</a><div class="bar"><a class="brand" href="./"><img src="images/nibbs-icon-96.png" alt="" width="36" height="36">Nibbs</a>
+<nav aria-label="Main"><a href="about.html">About</a><a href="support.html">Support</a></nav></div></header>
+<main id="main">
 <h1>About Nibbs</h1>
 <article class="letter">
 <figure class="snapshot">
@@ -39,8 +40,9 @@
 <p>Thank you again for being a part of this journey. One bite at a time.</p>
 <p class="sign">Dakota</p>
 </article>
+<p class="after-letter"><a class="btn-2" href="mailto:support@nibbs.app?subject=Nibbs%20idea">Send Dakota an idea</a></p>
 </main>
-<footer><div class="bar">© 2026 Vectrix LLC · Nibbs: Homework Planner · Questions: <span class="email">support@nibbs.app</span></div></footer>
+<footer><div class="bar"><nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="/web-terms/">Terms</a><a href="delete-account.html">Delete account</a></nav><p>© 2026 Vectrix LLC · Nibbs: Homework Planner · Questions: <span class="email">support@nibbs.app</span></p></div></footer>
 <!-- Cloudflare Web Analytics: cookieless visit counts -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "269d220787624fdca90721e46e804940"}'></script>
 </body>

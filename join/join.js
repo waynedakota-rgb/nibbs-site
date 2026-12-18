@@ -6,9 +6,9 @@
   'use strict';
   var ALPHABET = 'BCDFGHJKLMNPQRSTVWXZ'; // same letters as src/trees/rules.ts in nibbs-app
   var WEB_APP = 'https://app.nibbs.app';
-  // The web app's "Get the app" guide (?getapp=1) is switched on only on the test web app today.
-  // Set this to true in the same change that switches the guide on for app.nibbs.app.
-  var GET_APP_GUIDE_LIVE = false;
+  // The web app's "Get the app" guide (?getapp=1). On for app.nibbs.app since Dakota's 2026-12-14
+  // approval (nibbs-app installSheetOn); turned on here 2026-12-16 at Dakota's ask.
+  var GET_APP_GUIDE_LIVE = true;
   var PACKAGE = 'com.nibbsapp.planner';
   var PLAY = 'https://play.google.com/store/apps/details?id=' + PACKAGE +
     '&referrer=utm_source%3Dnibbs.app%26utm_medium%3Dinvite%26utm_campaign%3Dtree_invite';

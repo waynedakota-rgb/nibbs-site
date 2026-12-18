@@ -8,7 +8,8 @@
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<meta name="theme-color" content="#1F6B5E">
+<meta name="theme-color" content="#F5F7F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121A18" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://nibbs.app/privacy.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nibbs: Homework Planner">
@@ -22,11 +23,11 @@
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-<header><div class="bar"><a class="brand" href="./"><img src="images/nibbs-icon-96.png" alt="" width="36" height="36">Nibbs</a>
-<nav><a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a> · <a href="delete-account.html">Delete account</a></nav></div></header>
-<main>
+<header class="nav"><a class="skip" href="#main">Skip to main content</a><div class="bar"><a class="brand" href="./"><img src="images/nibbs-icon-96.png" alt="" width="36" height="36">Nibbs</a>
+<nav aria-label="Main"><a href="about.html">About</a><a href="support.html">Support</a></nav></div></header>
+<main id="main">
 <h1>Privacy policy</h1>
-<p class="updated">Last updated December 14, 2026</p>
+<p class="updated">Last updated December 18, 2026</p>
 <p>Nibbs: Homework Planner ("Nibbs") is made by Vectrix LLC ("we", "us"), a Georgia limited liability company. Nibbs helps students plan their homework one bite at a time. Nibbs is made for teens and college students: high school and college students aged 13 and older in the United States. We don't let anyone under 13 use it.</p>
 <p>This policy explains what Nibbs collects, why, who sees it, and how you delete it. It covers the Nibbs app. Today Nibbs is on Android, through Google Play, and in your web browser at app.nibbs.app (the web app). If anything is unclear, email <span class="email">support@nibbs.app</span> (in the app: Help, then Email support).</p>
 
@@ -34,14 +35,17 @@
 <p>We only collect what Nibbs needs to plan your homework and keep your account working.</p>
 <div class="table"><table>
 <tr><th>What</th><th>Examples</th><th>Where it comes from</th></tr>
-<tr><td>Account</td><td>Your email address and an account ID. The email comes from Google sign-in, or it's the one you type if you sign in with email and a password. If you use a password, our sign-in service keeps only a scrambled (hashed) copy of it, so no one at Nibbs can read it. A few early iPhone testers signed in with Apple; for them we have the email Apple shared, which may be a private relay address from Hide My Email. Your display name is stored only if you set one for Trees, and it's shown to your Tree members. Nibbs doesn't use your Google account name.</td><td>Google sign-in or email sign-in</td></tr>
-<tr><td>Your homework</td><td>Classes, assignments, tests, due dates, time estimates, homework times, finished bites, timer logs</td><td>You type it in</td></tr>
-<tr><td>Settings</td><td>Break length, notification choices, theme, whether today's plan is locked. These stay on your phone or in your browser</td><td>You set it</td></tr>
-<tr><td>Age group</td><td>"13–17" or "18+". If your app store answers an age check, also its group (under 13, 13–17 or 18+) and which store answered. We don't store your birthday</td><td>Your birth month and year, typed once the first time you open Nibbs, or later your phone's app store age check</td></tr>
-<tr><td>Trees</td><td>Trees you plant or join, your display name and forest-creature avatar, join requests, reports and blocks you make, assignments you share or receive, and who you let see your schedule</td><td>You, when you use Trees</td></tr>
-<tr><td>Support emails</td><td>What you write to us, the email address and name your email app sends with it, and our replies. Emails started from the app also include the app version, device type and OS version</td><td>You, when you email support</td></tr>
-<tr><td>Ads</td><td>Which ads were shown and tapped, plus device and app information Google AdMob needs to show an ad and stop fraud</td><td>Collected by Google AdMob when an ad shows, in the Android app only. The web app shows no ads today. A teen who says no to ads sees none</td></tr>
-<tr><td>Notifications</td><td>Your everyday reminders are scheduled on the phone itself and don't leave it. If you're signed in and notifications are on, your phone's push token (a random address for sending a notification to that phone) is saved with your account, along with what kind of phone it is. We use it only to send one reminder before an inactive account is deleted. Signing out removes it from your account. The web app sends no notifications today</td><td>Only if you allow notifications</td></tr>
+<tr><td data-label="What">Account</td><td data-label="Examples">Your email address and an account ID. The email comes from Google sign-in, or it's the one you type if you sign in with email and a password. If you use a password, our sign-in service keeps only a scrambled (hashed) copy of it, so no one at Nibbs can read it. A few early iPhone testers signed in with Apple; for them we have the email Apple shared, which may be a private relay address from Hide My Email. Your display name is stored only if you set one for Trees, and it's shown to your Tree members. Nibbs doesn't use your Google account name.</td><td data-label="Where it comes from">Google sign-in or email sign-in</td></tr>
+<tr><td data-label="What">Your homework</td><td data-label="Examples">Classes, assignments, tests, due dates, time estimates, homework times, finished bites, timer logs</td><td data-label="Where it comes from">You type it in</td></tr>
+<tr><td data-label="What">Google Classroom</td><td data-label="Examples">Only if you connect it: the title, class and due date of each assignment you add from Classroom</td><td data-label="Where it comes from">Google Classroom, read on your phone, saved when you tap Add (see Google Classroom below)</td></tr>
+<tr><td data-label="What">Settings</td><td data-label="Examples">Break length, notification choices, theme, whether today's plan is locked. These stay on your phone or in your browser</td><td data-label="Where it comes from">You set it</td></tr>
+<tr><td data-label="What">Age group</td><td data-label="Examples">"13–17" or "18+". If your app store answers an age check, also its group (under 13, 13–17 or 18+) and which store answered. We don't store your birthday</td><td data-label="Where it comes from">Your birth month and year, typed once the first time you open Nibbs, or later your phone's app store age check</td></tr>
+<tr><td data-label="What">Trees</td><td data-label="Examples">Trees you plant or join, your display name and forest-creature avatar, join requests, reports and blocks you make, assignments you share or receive, and who you let see your schedule</td><td data-label="Where it comes from">You, when you use Trees</td></tr>
+<tr><td data-label="What">Support emails</td><td data-label="Examples">What you write to us, the email address and name your email app sends with it, and our replies. Emails started from the app also include the app version, device type and OS version</td><td data-label="Where it comes from">You, when you email support</td></tr>
+<tr><td data-label="What">Ads</td><td data-label="Examples">Which ads were shown and tapped, plus device and app information Google AdMob needs to show an ad and stop fraud</td><td data-label="Where it comes from">Collected by Google AdMob when an ad shows, in the Android app only. The web app shows no ads today. A teen who says no to ads sees none</td></tr>
+<tr><td data-label="What">Plans</td><td data-label="Examples">Which plan you have (Bronze, Silver or Gold), monthly or yearly, when it renews or ends, and where you bought it. For plans bought on the website, also a customer number from Link</td><td data-label="Where it comes from">Google Play, or Link on the website, when you buy or your plan changes</td></tr>
+<tr><td data-label="What">How you found us</td><td data-label="Examples">Only if you opened the web app from one of our own tagged links, such as a Nibbs post on Facebook or Instagram: the site and the post the link was for, and when you opened it. Your browser keeps this until you sign in, then it's saved once with your account. We don't save the page you came from, your IP address or anything about your device. Nothing is saved for anyone under 13</td><td data-label="Where it comes from">The link you opened</td></tr>
+<tr><td data-label="What">Notifications</td><td data-label="Examples">On a phone, your everyday reminders are scheduled on the phone itself and don't leave it. In the web app, the reminders you turn on are saved with your account so we can send them on time: when each one is due and the words it shows, such as a homework name. Each one is deleted within a day after it's sent. If you're signed in and notifications are on, a push address for that phone or browser (a random address for sending a notification there) is saved with your account, along with what kind of phone it is. We use it to send your reminders, the alerts a parent turned on for a linked student (for example, a weekly summary or overdue work), and one reminder before an inactive account is deleted. Browser notifications are delivered by your browser's push service (for example, Google's for Chrome). Signing out removes that push address from your account</td><td data-label="Where it comes from">Only if you allow notifications</td></tr>
 </table></div>
 <p>We do not collect your contacts, photos, microphone, or browsing history. We do not use your camera. Nibbs itself does not collect your location — but the ads service (Google AdMob) sees your rough location from your IP address, as listed under 'Who we share it with' below.</p>
 <p><strong>This website</strong> (nibbs.app) doesn't set cookies. It counts visits with a visit counter that doesn't use cookies either (see Who we share it with).</p>
@@ -49,8 +53,9 @@
 <h2>How we use it</h2>
 <ul>
 <li>Rank and schedule your homework, and back it up to your account when you sign in.</li>
-<li>Send the notifications you turned on (today's plan, deadline risk, break's over), and one "Still there?" reminder before an inactive account is deleted.</li>
+<li>Send the notifications you turned on (today's plan, deadline risk, break's over), the alerts a parent turned on for a linked student, and one "Still there?" reminder before an inactive account is deleted.</li>
 <li>Let Trees members see what you chose to share, and keep teens and adults in separate Trees.</li>
+<li>Count how many times a day each of our tagged links is opened, and how many new accounts each post brings. We look at totals only, not at who opened a link.</li>
 <li>Answer your support emails and fix bugs you report.</li>
 <li>Keep Nibbs safe: act on reports, enforce blocks, and stop abuse.</li>
 </ul>
@@ -65,19 +70,28 @@
 <p>We share data only with the companies that run Nibbs for us, and with people you choose in Trees.</p>
 <div class="table"><table>
 <tr><th>Who</th><th>What they get</th><th>Why</th></tr>
-<tr><td>Our database and sign-in host</td><td>Your account and everything you save in Nibbs</td><td>Hosts our database and sign-in, in the United States</td></tr>
-<tr><td>Google</td><td>Sign-in only: Google confirms who you are</td><td>Google sign-in</td></tr>
-<tr><td>Our email service</td><td>Your email address and the 6-digit code in the email, if you sign in with email and a password</td><td>Sends the codes that confirm your email and reset your password</td></tr>
-<tr><td>Apple</td><td>Sign-in only, for the few accounts made with Sign in with Apple during our iPhone test. Sign in with Apple is switched off today</td><td>Sign in with Apple (switched off today)</td></tr>
-<tr><td>Google AdMob</td><td>Device and app information, your rough location from your IP address, and which ads were shown and tapped. Teens get Google's teen ad protections. We set ads to suit teens and block sensitive kinds, such as dating and gambling ads. For adults (18+) who allow personalized ads, Google may also use this to choose ads based on interests</td><td>Shows the ads that keep Nibbs free. Google's use is covered by <a href="https://policies.google.com/technologies/partner-sites">Google's policy for partner apps</a></td></tr>
-<tr><td>Our app update service</td><td>A random update ID, app version and device type when the app checks for updates, plus the error message if the app fails to start. For the inactive-account reminder: your push token and the reminder text, which it passes to Google or Apple to show it on your phone</td><td>Delivers app updates and push notifications</td></tr>
-<tr><td>Our email forwarding service</td><td>Emails you send to support@nibbs.app</td><td>Passes them on to our support inbox</td></tr>
-<tr><td>Our support inbox host</td><td>Emails you send to support, and our replies</td><td>Hosts our support inbox</td></tr>
-<tr><td>Our code and project service</td><td>Only support tickets sent from earlier versions of the app: the text, the topic, and app version, device type and OS version. Not your email or name. The app no longer sends tickets</td><td>Our team read and answered those tickets there, in a private project</td></tr>
-<tr><td>Our website host and visit counter</td><td>This website (nibbs.app) and the web app (app.nibbs.app). It hosts the web app, so it handles your browser's requests to load it, including your IP address. Visits to the web app are not counted. When you open a page on this website: the page address, the site you came from, your browser and device type, and your rough country. No cookies, no account details, and nothing that follows you to other sites</td><td>Counts visits to this website so we know how many people find Nibbs</td></tr>
-<tr><td>Trees members</td><td>Your display name and avatar, and a small gold coin by your name once you find all 10 setup coins. Assignments you choose to share: a copy of the name, class, due date, length and importance of a task you already have. Your schedule only if you allow it: Free/busy shows the times you've locked, Full shows your open assignments. No access by default</td><td>You decide in Manage sharing</td></tr>
+<tr><td data-label="Who">Our database and sign-in host</td><td data-label="What they get">Your account and everything you save in Nibbs</td><td data-label="Why">Hosts our database and sign-in, in the United States</td></tr>
+<tr><td data-label="Who">Google</td><td data-label="What they get">Sign-in only: Google confirms who you are</td><td data-label="Why">Google sign-in</td></tr>
+<tr><td data-label="Who">Our email service</td><td data-label="What they get">Your email address and the 6-digit code in the email, if you sign in with email and a password</td><td data-label="Why">Sends the codes that confirm your email and reset your password</td></tr>
+<tr><td data-label="Who">Our purchase service</td><td data-label="What they get">Your account ID (a random number, not your name or email), your plan, and the purchase details Google Play or Link send it</td><td data-label="Why">Keeps track of which plan each account has</td></tr>
+<tr><td data-label="Who">Link, Stripe's checkout service</td><td data-label="What they get">Website purchases only: your account email and account ID. At checkout you give Link your payment details directly. We don't see your full card number</td><td data-label="Why">Sells website plans for us, takes the payment and emails receipts. Link's use is covered by its own privacy policy</td></tr>
+<tr><td data-label="Who">Apple</td><td data-label="What they get">Sign-in only, for the few accounts made with Sign in with Apple during our iPhone test. Sign in with Apple is switched off today</td><td data-label="Why">Sign in with Apple (switched off today)</td></tr>
+<tr><td data-label="Who">Google AdMob</td><td data-label="What they get">Device and app information, your rough location from your IP address, and which ads were shown and tapped. Teens get Google's teen ad protections. We set ads to suit teens and block sensitive kinds, such as dating and gambling ads. For adults (18+) who allow personalized ads, Google may also use this to choose ads based on interests</td><td data-label="Why">Shows the ads that keep Nibbs free. Google's use is covered by <a href="https://policies.google.com/technologies/partner-sites">Google's policy for partner apps</a></td></tr>
+<tr><td data-label="Who">Our app update service</td><td data-label="What they get">A random update ID, app version and device type when the app checks for updates, plus the error message if the app fails to start. For phone notifications: your push token and the reminder text, which it passes to Google or Apple to show it on your phone</td><td data-label="Why">Delivers app updates and push notifications</td></tr>
+<tr><td data-label="Who">Our email forwarding service</td><td data-label="What they get">Emails you send to support@nibbs.app</td><td data-label="Why">Passes them on to our support inbox</td></tr>
+<tr><td data-label="Who">Our support inbox host</td><td data-label="What they get">Emails you send to support, and our replies</td><td data-label="Why">Hosts our support inbox</td></tr>
+<tr><td data-label="Who">Our code and project service</td><td data-label="What they get">Only support tickets sent from earlier versions of the app: the text, the topic, and app version, device type and OS version. Not your email or name. The app no longer sends tickets</td><td data-label="Why">Our team read and answered those tickets there, in a private project</td></tr>
+<tr><td data-label="Who">Our website host and visit counter</td><td data-label="What they get">This website (nibbs.app) and the web app (app.nibbs.app). It hosts the web app, so it handles your browser's requests to load it, including your IP address. This visit counter doesn't count visits to the web app. When you open a page on this website: the page address, the site you came from, your browser and device type, and your rough country. No cookies, no account details, and nothing that follows you to other sites</td><td data-label="Why">Counts visits to this website so we know how many people find Nibbs</td></tr>
+<tr><td data-label="Who">Trees members</td><td data-label="What they get">Your display name and avatar, and a small gold coin by your name once you find all 10 setup coins. Assignments you choose to share: a copy of the name, class, due date, length and importance of a task you already have. Your schedule only if you allow it: Free/busy shows the times you've locked, Full shows your open assignments. No access by default</td><td data-label="Why">You decide in Manage sharing</td></tr>
 </table></div>
 <p>These companies use your data to provide their service to us, under their own terms. We may also share data if the law requires it, or to protect someone's safety.</p>
+
+<h2>Google Classroom</h2>
+<p>In the Android app, Gold members can choose to connect Google Classroom. Nibbs then asks Google for two read-only permissions: to see your Classroom classes, and to see your own course work. With them, Nibbs reads the names and sections of your active classes, the published assignments in those classes (title, due date and time, description and link), and whether you already turned each one in. Nibbs doesn't read your grades, classmates, email or files, and it can't change anything in Classroom.</p>
+<p>This reading happens on your phone. Your Google permission and the name of the Google account you connected stay on your phone and aren't sent to our servers. New assignments wait in "New from school" on your phone. When you tap Add, that assignment's title, class and due date are saved to your Nibbs account like one you typed, and a parent you linked sees it the same way. Descriptions and links stay on your phone.</p>
+<p>We use Google Classroom data only to bring your assignments into your planner. We don't use it for ads, sell it, or use it to train AI models. Apart from a parent you linked, it goes only to our database host, which stores your account for us.</p>
+<p>To disconnect, go to Settings, School import, Google Classroom, Remove. Nibbs hands the permission back to Google and deletes it from your phone. Signing out or deleting your account does the same. You can also remove Nibbs at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<p>Nibbs' use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
 <h2>Students aged 13 to 17</h2>
 <ul>
@@ -115,7 +129,7 @@
 </ul>
 
 </main>
-<footer><div class="bar">© 2026 Vectrix LLC · Nibbs: Homework Planner · Questions: <span class="email">support@nibbs.app</span></div></footer>
+<footer><div class="bar"><nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="/web-terms/">Terms</a><a href="delete-account.html">Delete account</a></nav><p>© 2026 Vectrix LLC · Nibbs: Homework Planner · Questions: <span class="email">support@nibbs.app</span></p></div></footer>
 <!-- Cloudflare Web Analytics: cookieless visit counts -->
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "269d220787624fdca90721e46e804940"}'></script>
 </body>
