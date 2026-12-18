@@ -40,7 +40,7 @@ EDITS = [
     ('<a class="brand" href="./"><img src="images/nibbs-icon-96.png"', '<a class="brand" href="/"><img src="/images/nibbs-icon-96.png"'),
     ('<nav aria-label="Main"><a href="about.html">About</a><a href="support.html">Support</a></nav>',
      '<nav aria-label="Main"><a href="/about.html">About</a><a href="/support.html">Support</a></nav>'),
-    ('<nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></nav>',
+    ('<nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="/web-terms/">Terms</a><a href="delete-account.html">Delete account</a></nav>',
      '<nav aria-label="Footer"><a href="/privacy.html">Privacy</a><a href="/web-terms/">Terms</a><a href="/delete-account.html">Delete account</a></nav>'),
     ('<p class="updated">Last updated December 1, 2026</p>', '<p class="updated">Last updated December 16, 2026</p>'),
     ('as described in our <a href="privacy.html">Privacy policy</a>', 'as described in our <a href="/privacy.html">Privacy policy</a>'),
