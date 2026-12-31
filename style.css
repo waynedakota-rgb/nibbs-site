@@ -81,9 +81,15 @@ footer p { margin: 0; max-width: none; }
 .statement { --ink: var(--text); --accent: var(--primary); --font-display: "Lexend", system-ui, sans-serif; --display-weight: 600; --display-tracking: -0.02em; --t-h2: min(6vw, 84px); background: var(--bg); }
 /* One screen, the statement in the middle of it, not stuck at the top over empty space. */
 .section.statement { display: flex; align-items: center; }
-.section.statement > .wrap { width: 100%; }
+.section.statement > .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: clamp(24px, 4vw, 64px); }
+.statement-nibbs { width: clamp(120px, 16vw, 240px); height: auto; }
+@media (max-width: 699px) {
+  .section.statement { min-height: 0; padding-top: 96px; padding-bottom: 96px; }
+  .section.statement > .wrap { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .statement-nibbs { width: 88px; order: -1; }
+}
 /* .section p (18px muted) used to win over the moment's own size; this restores the statement. */
-.section.statement .mo-wh__text { margin: 0; font-size: var(--t-h2); line-height: 1.16; font-weight: 600; letter-spacing: -0.02em; color: var(--text); max-width: 18ch; font-family: var(--font-display); }
+.section.statement .mo-wh__text { margin: 0; font-size: clamp(2.2rem, 7vw, var(--t-h2)); line-height: 1.16; font-weight: 600; letter-spacing: -0.02em; color: var(--text); max-width: 18ch; font-family: var(--font-display); }
 @media (prefers-color-scheme: dark) { .statement { --accent: var(--primary); } }
 
 /* Home: every section is one screen, text left, picture right on one line */
