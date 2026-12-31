@@ -218,6 +218,11 @@ main { overflow-wrap: break-word; }
 .btn-2 { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 2px solid var(--primary); border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; color: var(--primary-deep); background: transparent; transition: background-color .18s ease; }
 .btn-2:hover { background: var(--primary-soft); color: var(--primary-deep); text-decoration: none; }
 .btn-2:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+.btn-1 { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 2px solid var(--primary-deep); border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; color: var(--bg); background: var(--primary-deep); margin: 0 8px 8px 0; transition: background-color .18s ease; }
+.btn-1:hover { background: var(--primary); border-color: var(--primary); color: var(--bg); text-decoration: none; }
+.btn-1:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+.prices { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 6px; }
+.prices li { font-size: 16px; }
 .section p.more { margin: 18px 0 0; }
 ol.steps { list-style: none; counter-reset: step; padding: 0; margin: 16px 0 0; }
 ol.steps li { counter-increment: step; position: relative; max-width: 54ch; padding: 8px 0 8px 40px; color: var(--muted); font-size: 17px; line-height: 1.55; }
