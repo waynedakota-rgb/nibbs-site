@@ -56,6 +56,9 @@ PAGES = {
         ('<p>This reading happens on your phone or in your browser. In the Android app, your Google permission and the name of the Google account you connected stay on your phone. In the web app, Google\'s permission is kept only in that browser tab, for about an hour, and isn\'t saved. Neither is sent to our servers. New assignments wait in "New from school" on that phone or browser. When you tap Add,',
          '<p>This reading happens on your phone. Your Google permission and the name of the Google account you connected stay on your phone and aren\'t sent to our servers. New assignments wait in "New from school" on your phone. When you tap Add,'),
         ('Descriptions and links stay on that phone or browser.</p>', 'Descriptions and links stay on your phone.</p>'),
+        # Parent alert email fallback (DRAFT, Dec 31): Android copy names only the phone.
+        ('If a parent has no phone or browser set up for alerts,', 'If a parent has no phone set up for alerts,'),
+        ("and a parent's alerts when no phone or browser is set up for them</td>", "and a parent's alerts when no phone is set up for them</td>"),
         ('Nibbs hands the permission back to Google and deletes it from that phone or browser. Signing out or deleting your account does the same. In the web app, if the permission has already run out in that tab, remove Nibbs at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> to end it. You can also remove',
          'Nibbs hands the permission back to Google and deletes it from your phone. Signing out or deleting your account does the same. You can also remove'),
         # Screenshot import (Android only, Gold). Wording approved by Dakota 2026-12-16 (mockup 8, "Yes").

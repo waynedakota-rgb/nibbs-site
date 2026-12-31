@@ -374,3 +374,25 @@ a, button, summary { touch-action: manipulation; }
   .hero-sec .hero-nibbs { animation-delay: .34s; }
 }
 .hero-parent { margin: 8px 0 0; font-size: 17px; }
+
+/* Parents: plan cards and how parents link (check 30, Dec 31) */
+.section p.lead-in { margin: 4px 0 0; color: var(--muted); font-size: 18px; }
+.parents-head { max-width: 62ch; }
+.section p.success { font-weight: 600; color: var(--primary-deep); font-size: 19px; margin-top: 4px; }
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 760px; margin: 28px 0 0; font-variant-numeric: tabular-nums; }
+.plan { background: var(--surface); border: 1px solid var(--hairline); border-radius: 20px; padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 6px; }
+.plan-gold { border: 2px solid var(--primary); order: -1; }
+.section .plan h3 { font-size: 24px; margin: 0; color: var(--text); }
+.section .plan p { margin: 0; }
+.section p.plan-tag { align-self: flex-start; background: var(--primary-soft); color: var(--primary-deep); font-weight: 600; font-size: 13px; letter-spacing: .02em; padding: 4px 10px; border-radius: 999px; margin-bottom: 4px; }
+.section p.plan-what { font-size: 16px; color: var(--text); line-height: 1.45; }
+.section p.plan-price { margin-top: auto; padding-top: 10px; font-weight: 600; font-size: 17px; color: var(--primary-deep); }
+.section p.plans-free { margin: 16px 0 0; font-size: 16px; }
+.link-how { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px 48px; align-items: center; max-width: 900px; margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--hairline); }
+.section .link-how h3 { font-size: 22px; margin: 0 0 4px; color: var(--text); }
+.link-how .phone { --pw: 230px; }
+@media (max-width: 699px) {
+  .plans { grid-template-columns: 1fr; gap: 14px; }
+  .link-how { grid-template-columns: 1fr; justify-items: start; margin-top: 40px; padding-top: 32px; }
+  .link-how .phone { --pw: 220px; justify-self: center; }
+}
