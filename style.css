@@ -115,9 +115,12 @@ main.home { width: 100%; padding: 0; overflow-x: clip; }
 /* The badge PNG carries its own clear space. Where supported, show only the artwork box and keep the space as margin, so edges line up with the text. */
 @supports (object-view-box: inset(0)) { .store { margin: calc(var(--bh) * .25) 0; } .store img { object-view-box: inset(16.4% 6.35%); height: var(--bh); width: calc(var(--bh) * 3.357); border-radius: calc(var(--bh) * .13); } }
 @media (hover: hover) and (pointer: fine) { .store:hover { transform: translateY(-2px); filter: drop-shadow(0 6px 10px rgba(20, 34, 30, .22)); } }
-.btn-web { display: inline-flex; align-items: center; justify-content: center; gap: 9px; height: var(--bh); padding: 0 20px 0 16px; background: #000; color: #fff; border: 1px solid #A6A6A6; border-radius: 6px; font-weight: 600; font-size: 15px; letter-spacing: .01em; text-decoration: none; transition: transform .16s cubic-bezier(.23, 1, .32, 1), box-shadow .16s cubic-bezier(.23, 1, .32, 1), background-color .16s cubic-bezier(.23, 1, .32, 1); }
+/* One primary button look site-wide (= .btn-1), one secondary (.btn-2); the Play badge stays Google's own. */
+.btn-web { display: inline-flex; align-items: center; justify-content: center; gap: 9px; height: var(--bh); min-height: 48px; padding: 0 20px 0 16px; background: var(--primary-deep); color: var(--bg); border: 2px solid var(--primary-deep); border-radius: 8px; font-weight: 600; font-size: 15px; letter-spacing: .01em; text-decoration: none; transition: transform .16s cubic-bezier(.23, 1, .32, 1), box-shadow .16s cubic-bezier(.23, 1, .32, 1), background-color .16s cubic-bezier(.23, 1, .32, 1); }
 .btn-web svg { width: 18px; height: 18px; flex: none; }
-@media (hover: hover) and (pointer: fine) { .btn-web:hover { color: #fff; background: #14221E; transform: translateY(-2px); box-shadow: 0 6px 12px rgba(20, 34, 30, .22); text-decoration: none; } }
+@media (hover: hover) and (pointer: fine) { .btn-web:hover { color: var(--bg); background: var(--primary); border-color: var(--primary); text-decoration: none; } }
+footer.closing .btn-web { background: #F5F7F4; border-color: #F5F7F4; color: #174F45; }
+@media (hover: hover) and (pointer: fine) { footer.closing .btn-web:hover { background: #fff; border-color: #fff; color: #174F45; } }
 .btn-web:active, .store:active, .btn-1:active, .btn-2:active { transform: scale(.97); }
 .store:focus-visible, .btn-web:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
 .small { font-size: 15px !important; color: var(--muted); margin: 8px 0 0 !important; }
@@ -133,7 +136,7 @@ main.home { width: 100%; padding: 0; overflow-x: clip; }
 .phone::before, .phone::after { content: ""; position: absolute; width: 4px; background: linear-gradient(90deg, #0C1613, #2B3A35); }
 .phone::before { right: -3px; top: 24%; height: 15%; border-radius: 0 3px 3px 0; }
 .phone::after { left: -3px; top: 17%; height: 8%; border-radius: 3px 0 0 3px; background: linear-gradient(270deg, #0C1613, #2B3A35); box-shadow: 0 calc(var(--pw) * .21) 0 #1B2723; }
-.phone img { display: block; width: 100%; height: auto; border-radius: 31px; box-shadow: 0 0 0 2px #050908; }
+.phone img { display: block; width: 100%; height: auto; border-radius: 31px; box-shadow: 0 0 0 2px #050908; background: #F5F7F4; }
 .art-hero { padding-left: calc(var(--pw) * .48); }
 .art-hero .phone:not(.phone-back) { z-index: 1; }
 .phone-back { position: absolute; left: 50%; top: 50%; width: calc(var(--pw) * .84); z-index: 0; transform: translate(calc(-50% - var(--pw) * .43), -42%); border-radius: 36px; padding: 8px; }
@@ -165,7 +168,7 @@ footer.closing a:focus-visible, footer.closing .store:focus-visible, footer.clos
 .close-row .actions { margin-top: 28px; }
 footer.closing .foot-row { padding: 16px 0 0; border-top: 1px solid rgba(245, 247, 244, .2); color: rgba(245, 247, 244, .82); }
 footer.closing p { max-width: none; }
-.legal { flex: 1 0 100%; margin: 0; font-size: 13px; line-height: 1.5; color: rgba(245, 247, 244, .7); }
+.legal { flex: 1 0 100%; margin: 0; font-size: 13px; line-height: 1.5; color: rgba(245, 247, 244, .82); }
 
 @media (prefers-reduced-motion: no-preference) {
   @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -224,12 +227,13 @@ main { overflow-wrap: break-word; }
 
 /* Story pass */
 .eyebrow { margin: 0 0 10px !important; font-size: 15px !important; font-weight: 600; letter-spacing: .04em; text-transform: none; color: var(--primary-deep) !important; }
-.hero-nibbs { position: absolute; z-index: 2; right: calc((100% - var(--pw) * 1.48) / 2); bottom: 0; width: calc(var(--pw) * .46); height: auto; pointer-events: none; filter: drop-shadow(0 12px 12px rgba(15, 52, 45, .25)); }
+/* Hangs off the phone's lower right corner, clear of the cards' text (delight review B). */
+.hero-nibbs { position: absolute; z-index: 2; right: calc((100% - var(--pw) * 1.48) / 2 - var(--pw) * .38); bottom: -36px; width: calc(var(--pw) * .46); height: auto; pointer-events: none; filter: drop-shadow(0 12px 12px rgba(15, 52, 45, .25)); }
 .btn-2 { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; border: 2px solid var(--primary); border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; color: var(--primary-deep); background: transparent; transition: background-color .16s cubic-bezier(.23, 1, .32, 1), transform .16s cubic-bezier(.23, 1, .32, 1); }
-.btn-2:hover { background: var(--primary-soft); color: var(--primary-deep); text-decoration: none; }
+@media (hover: hover) and (pointer: fine) { .btn-2:hover { background: var(--primary-soft); color: var(--primary-deep); text-decoration: none; } }
 .btn-2:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
 .btn-1 { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; border: 2px solid var(--primary-deep); border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; color: var(--bg); background: var(--primary-deep); margin: 0 8px 8px 0; transition: background-color .16s cubic-bezier(.23, 1, .32, 1), transform .16s cubic-bezier(.23, 1, .32, 1); }
-.btn-1:hover { background: var(--primary); border-color: var(--primary); color: var(--bg); text-decoration: none; }
+@media (hover: hover) and (pointer: fine) { .btn-1:hover { background: var(--primary); border-color: var(--primary); color: var(--bg); text-decoration: none; } }
 .btn-1:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
 .prices { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 6px; font-variant-numeric: tabular-nums; }
 .prices li { font-size: 16px; }
@@ -241,7 +245,7 @@ ol.steps li::before { content: counter(step); position: absolute; left: 0; top: 
 .close-line { margin: 18px 0 0; font-size: 22px; line-height: 1.35; font-weight: 500; }
 .after-letter { margin: 24px 0 0; }
 @media (max-width: 640px) {
-  .hero-sec .hero-nibbs { width: 92px; right: calc((100% - var(--pw)) / 2); bottom: 8px; }
+  .hero-sec .hero-nibbs { width: 88px; right: calc((100% - var(--pw)) / 2 - 70px); bottom: -28px; }
   #parents .split { grid-template-rows: auto auto; }
   #story .art { padding: 28px 0; }
 }
@@ -277,7 +281,7 @@ header nav a, footer nav a { min-width: 44px; justify-content: center; }
 }
 
 @media (min-width: 641px) { .faq p { margin-bottom: 6px; } }
-@media (max-width: 1100px) { .hero-nibbs { right: calc((100% - var(--pw)) / 2); } }
+@media (max-width: 1100px) { .hero-nibbs { right: calc((100% - var(--pw)) / 2 - var(--pw) * .38); } }
 @media (max-width: 820px) and (min-width: 641px) {
   .section:not(.hero-sec):not(#faq) .split > :first-child, .section:not(.hero-sec):not(#faq) .split > .art { grid-column: 1 / 13; }
   .section:not(.hero-sec):not(#faq) .art { --pw: 260px; min-height: 0; padding: 28px 0 0; }
@@ -355,3 +359,18 @@ footer.closing .legal { order: 4; }
 @media (max-width: 900px) { .pains { grid-template-columns: 1fr; } .pain .phone { --pw: 240px; } }
 
 a, button, summary { touch-action: manipulation; }
+
+/* Text links that stand alone get a 44px tap target. */
+.more > a:not([class]) { display: inline-flex; align-items: center; min-height: 44px; }
+/* Hero entrance (emil-kowalski-design): one short rise, headline first, Nibbs last. */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes nb-rise { from { opacity: 0; transform: translateY(8px); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
+  .hero-sec h1, .hero-sec .lead, .hero-sec .actions, .hero-sec .hero-parent, .hero-sec .art-hero .phone:not(.phone-back), .hero-sec .hero-nibbs { animation: nb-rise .5s cubic-bezier(.23, 1, .32, 1) both; }
+  .hero-sec .lead { animation-delay: .06s; }
+  .hero-sec .actions, .hero-sec .hero-parent { animation-delay: .12s; }
+  @keyframes nb-fade { from { opacity: 0; } to { opacity: 1; } }
+  .hero-sec .art-hero .phone:not(.phone-back) { animation-delay: .18s; }
+  .hero-sec .phone-back { animation: nb-fade .5s cubic-bezier(.23, 1, .32, 1) .24s both; }
+  .hero-sec .hero-nibbs { animation-delay: .34s; }
+}
+.hero-parent { margin: 8px 0 0; font-size: 17px; }

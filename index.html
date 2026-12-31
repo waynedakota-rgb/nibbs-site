@@ -134,7 +134,7 @@
 </script>
 </head>
 <body>
-<header class="nav"><a class="skip" href="#main">Skip to main content</a><div class="bar"><a class="brand" href="./"><img src="images/nibbs-icon-96.png" alt="" width="36" height="36">Nibbs</a>
+<header class="nav"><a class="skip" href="#main">Skip to main content</a><div class="bar"><a class="brand" translate="no" href="./"><img src="images/nibbs-icon-96.png" alt="" width="36" height="36">Nibbs</a>
 <nav aria-label="Main"><a href="about.html">About</a><a href="#parents">For parents</a><a href="support.html">Support</a></nav></div></header>
 <main id="main" class="home">
 <section class="section hero-sec" id="top">
@@ -145,6 +145,8 @@
 <p class="lead">Too much homework, too few hours, and no idea where to start? Add it all and Nibbs puts it in order, with a reason for each one. Then it fits the work into the time you have.</p>
 <div class="actions"><a class="store" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dhero"><img src="images/google-play-badge.png" alt="Get it on Google Play" width="646" height="250"></a><a class="btn-web" href="https://app.nibbs.app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg>Open the web app</a></div>
 <p class="small only-other">On Android? <a href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dhero_text">Get Nibbs on Google Play.</a></p>
+<!-- DRAFT, NOT YET APPROVED (delight review C): a line for parents in the hero. -->
+<p class="hero-parent">Parent? <a class="only-other" href="https://app.nibbs.app/?as=parent&amp;utm_source=nibbs.app&amp;utm_medium=website&amp;utm_campaign=hero_parent">See a sample week</a><a class="only-android" href="#for-parents">See what you get</a>, before you make an account.</p>
 </div>
 <div class="art art-hero"><figure class="phone phone-back" aria-hidden="true"><img src="images/screen-ranked-plan.webp" alt="" width="520" height="988" loading="lazy" decoding="async"></figure><figure class="phone"><picture><source srcset="images/screen-today-bites.webp" type="image/webp"><img src="images/screen-today-bites.png" alt="Nibbs on a phone, showing Today's Bites for a sample day: card number 1, Lab report: reaction rates, with its reason, High impact, due Thu, and a Start button." width="520" height="988" fetchpriority="high" decoding="async"></picture></figure><img class="hero-nibbs" src="images/nibbs.png" alt="" width="220" height="244" decoding="async"></div>
 </div>
@@ -159,14 +161,14 @@
 <li><figure class="plan-fig"><img src="images/step-order.webp" alt="Nibbs Plan list with tasks numbered 1, 2 and 3, each with a reason such as High impact, due Thu." width="506" height="408" loading="lazy" decoding="async"></figure><h3>Nibbs puts it in order</h3><p>Every task gets a number and a plain reason, like High impact, due Thu.</p></li>
 <li><figure class="plan-fig"><img src="images/step-start.webp" alt="Nibbs Today's Bites with card number 1 and its Start button, then a 5 minute break." width="506" height="408" loading="lazy" decoding="async"></figure><h3>Start with Today's Bites</h3><p>Tap Start on number 1. Nibbs times the bite and builds in a break.</p></li>
 </ol>
-<p class="more"><a class="btn-2" href="#parents">See what parents get</a></p>
+<p class="more"><a class="btn-2" href="#for-parents">See What Parents Get</a></p>
 </div>
 </section>
 <section class="section alt" id="ranking">
 <div class="wrap split">
 <div>
 <h2>Your homework, in the right order</h2>
-<p>Nibbs: Homework Planner is a free homework planner for high school and college students<span class="only-android">, on Android</span><span class="only-other">, on Android and the web</span>. Add your assignments and tests. Nibbs ranks them by how much they matter and how long they take, then fits them into the homework times you choose.</p>
+<p>Nibbs: Homework Planner is a free homework planner for students 13 and up<span class="only-android">, on Android</span><span class="only-other">, on Android and the web</span>. Add your assignments and tests. Nibbs ranks them by how much they matter and how long they take, then fits them into the homework times you choose.</p>
 <ul>
 <li>A focus timer with breaks, and a plan that adjusts when you fall behind.</li>
 <li>Trees: small study groups with friends your own age. Share an assignment, cheer each other on, and choose who can see your schedule.</li>
@@ -179,11 +181,11 @@
 <section class="section alt" id="for-parents" aria-labelledby="for-parents-h">
 <!-- DRAFT wording, NOT YET APPROVED (Dakota Dec 31 03:37 UTC: pages that speak to paying parents, with demo screens about their pain points). Pictures are the app's demo student Sam, labeled as made up. RELEASE GATE (check 18): the weekly summary sentence ships only if a summary is proven on Android; otherwise cut it here, in #parents and in the app. -->
 <div class="wrap">
-<h2 id="for-parents-h">What changes for you as a parent</h2>
+<h2 id="for-parents-h">Know how the week is going, without asking every night</h2>
 <div class="pains">
 <article class="pain">
 <div class="pain-text">
-<p class="pain-q">"I find out how the week went when the grade comes in."</p>
+<p class="pain-q">“I find out how the week went when the grade comes in.”</p>
 <h3>See the week while it's happening</h3>
 <p>Days that went to plan, work finished and on time, and anything overdue, by class and assignment name. Past weeks are there too.</p>
 </div>
@@ -191,43 +193,44 @@
 </article>
 <article class="pain">
 <div class="pain-text">
-<p class="pain-q">"Late work is always a surprise."</p>
+<p class="pain-q">“Late work is always a surprise.”</p>
 <h3>Hear about it the next morning</h3>
-<p>When an assignment goes overdue, Nibbs tells you around 8 AM the next day and names the class and the assignment. A weekly summary comes on the day and time you pick. Alerts are part of Gold.</p>
+<p>When an assignment goes overdue, Nibbs tells you around 8 AM your time the next day and names the class and the assignment. A weekly summary comes on the day and time you pick. Alerts are part of Gold.</p>
 </div>
 <figure class="phone"><picture><source srcset="images/screen-parent-alerts.webp" type="image/webp"><img src="images/screen-parent-alerts.png" alt="Demo lock screen with two Nibbs alerts about a made-up student, Sam: History, Chapter 12 questions is overdue, and Sam's week, 7 of 8 done, 6 on time." width="520" height="988" loading="lazy" decoding="async"></picture></figure>
 </article>
 <article class="pain">
 <div class="pain-text">
-<p class="pain-q">"Every night ends in the same argument."</p>
+<p class="pain-q">“Every night ends in the same argument.”</p>
 <h3>Your student runs their own plan</h3>
-<p>Nibbs puts their homework in order and splits big jobs into small bites, so the plan does the asking. Your student sees the same report you see, and which alerts you get.</p>
+<p>Nibbs puts their homework in order and splits big jobs into small bites, so the plan does the asking. Your student can see the same report you see, and which alerts you get.</p>
 </div>
 <figure class="phone"><picture><source srcset="images/screen-today-bites.webp" type="image/webp"><img src="images/screen-today-bites.png" alt="Nibbs Today screen: the student's bites for today, in order." width="520" height="988" loading="lazy" decoding="async"></picture></figure>
 </article>
 </div>
 <div class="pain-last">
-<p class="pain-q">"What if I pay and my student ignores it?"</p>
-<p>Look first. The sample week shows every parent screen with a made-up student, before you make an account. New subscribers may get a free trial. You'll see it before you pay.</p>
-<p class="more"><a class="btn-1 only-other" href="https://app.nibbs.app/?as=parent&amp;utm_source=nibbs.app&amp;utm_medium=website&amp;utm_campaign=parent_sample">See A Sample Week</a><a class="btn-1 only-android" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dparent_sample">See A Sample Week</a> <a class="btn-2" href="#parents">Prices</a></p>
+<p class="pain-q">“What if I pay and my student ignores it?”</p>
+<p>Look first. The sample week shows the parent screens with a made-up student, before you make an account. New subscribers may get a free trial. You'll see it before you pay.</p>
+<p>Without it, the report card is often the first time you hear how the week went.</p>
+<p class="more"><a class="btn-1 only-other" href="https://app.nibbs.app/?as=parent&amp;utm_source=nibbs.app&amp;utm_medium=website&amp;utm_campaign=parent_sample">See A Sample Week</a><a class="btn-1 only-android" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dparent_sample">See A Sample Week</a> <a class="btn-2" href="#parents">See Prices</a></p>
 </div>
 </div>
 </section>
 <section class="section" id="parents">
 <div class="wrap split">
 <div>
-<h2>Help without the nightly "did you do your homework?"</h2>
+<h2>Help without the nightly homework question</h2>
 <p>Your student runs their own plan. With the parent view you see how the week went: bites done, work on time, and planned versus done. A weekly summary comes to you. Gold is no ads, plus school import, full reports, the parent view and alerts, and family coverage for up to 6 linked students.</p>
-<p>Nibbs is for students 13 and up. Students can always see which alerts a parent gets.</p>
+<p>Nibbs is for students 13 and up. Students can see which alerts a parent gets.</p>
 <!-- DRAFT wording, NOT YET APPROVED (journey change 1, Dec 31): prices, parent button, parent-built line. -->
 <ul class="prices" aria-label="Prices in US dollars">
-<li><strong>Bronze</strong> free, with every planning tool and ads</li>
-<li><strong>Silver</strong> $1.99 a month or $9.99 a year</li>
-<li><strong>Gold</strong> $4.99 a month or $39.99 a year</li>
+<li><strong translate="no">Bronze</strong> free, with ads</li>
+<li><strong translate="no">Silver</strong> $1.99 a month or $9.99 a year. It also turns off ads in your linked students’ app.</li>
+<li><strong translate="no">Gold</strong> $4.99 a month or $39.99 a year, for up to 6 students in your house.</li>
 </ul>
 <p class="small">Prices in US dollars. Checkout shows the exact price you'll pay.</p>
 <p class="small">Nibbs was built by a parent, for their own student first.</p>
-<p class="more"><a class="btn-1 only-other" href="https://app.nibbs.app/?as=parent&amp;utm_source=nibbs.app&amp;utm_medium=website&amp;utm_campaign=parent_setup">Set Up As A Parent</a><a class="btn-1 only-android" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dparent_setup">Set Up As A Parent</a> <a class="btn-2" href="#parents-link">How parents link</a></p>
+<p class="more"><a class="btn-1 only-other" href="https://app.nibbs.app/?as=parent&amp;utm_source=nibbs.app&amp;utm_medium=website&amp;utm_campaign=parent_setup">Set Up As A Parent</a><a class="btn-1 only-android" href="https://play.google.com/store/apps/details?id=com.nibbsapp.planner&amp;referrer=utm_source%3Dnibbs.app%26utm_medium%3Dwebsite%26utm_campaign%3Dparent_setup">Set Up As A Parent</a> <a class="btn-2" href="#parents-link">How Parents Link</a></p>
 <ol class="steps" id="parents-link">
 <li>Get Nibbs and sign in.</li>
 <li>Your student opens Reports, then Add a parent, and shows you a code.</li>
